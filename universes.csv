@@ -257,6 +257,7 @@ adlift,cran
 ADLP,cran
 admetshiny,xavierclementegarcia
 admiral,pharmaverse
+admiralagent,yanmingyu92
 admiraldev,pharmaverse
 admiralmetabolic,pharmaverse
 admiralneuro,pharmaverse
@@ -1243,6 +1244,7 @@ avstrat,mwloewen
 AWAggregator,bioc
 awardFindR,ropensci
 awdb,kbvernon
+awe,olawaleawe
 aweek,reconhub
 aweSOM,cran
 AWFisher,bioc
@@ -1381,7 +1383,6 @@ banR,joelgombin
 banter,swfsc
 banxicoR,eflores89
 baorista,ercrema
-bapred,romanhornung
 BAQM,cpa-wrk
 BAR,cran
 barbieQ,bioc
@@ -3771,6 +3772,7 @@ clockplot,mahmudstat
 clogitboost,haoluns
 clogitL1,cran
 Clomial,bioc
+ClonalIndices,soniasurgy
 ClonalSim,bioc
 cloneRate,bdj34
 CloneSeeker,cran
@@ -4201,6 +4203,7 @@ comparison,jmcurran
 ComparisonSurv,chenzgz
 compas,wongswk
 COMPASS,bioc
+CompCausal,uofuepibio
 CompClassMetrics,cran
 compcodeR,bioc
 compdb,cyianor
@@ -5245,7 +5248,7 @@ DatabionicSwarm,mthrun
 datacaged,gecomt
 DataClean,xiaoruizhu
 datacleanr,the-hull
-datacommons,tidy-intelligence
+datacommons,econdataverse
 dataCompare,seewe
 DataCraftR,carlosrivera1212
 datacult,gilberto-sassi
@@ -5802,6 +5805,7 @@ dfsaneacc,johngardenghi
 dfvad,shipei-zeng
 dga,olivierbinette
 DGEAR,koushikbardhan2000
+dgeecr,jdrdionisio
 DGEobj,cb4ds
 DGEobj.utils,cb4ds
 dggridR,r-barnes
@@ -6020,6 +6024,7 @@ DisImpact,vinhdizzo
 dismo,rspatial
 disordR,robinhankin
 dispeRse,jgregoriods
+disperseR,cherraiz
 dispersionIndicators,etiennejls
 displease,coolbutuseless
 dispmod,luca-scr
@@ -7109,6 +7114,7 @@ EMSaov,ek-lee
 EMSC,khliland
 EMSNM,denglinsui
 EMSS,sangkyustat
+EmStanS,sooyongl
 emstreeR,allanvc
 EMT,uwemenzel
 EMTscore,bioc
@@ -7201,6 +7207,7 @@ eoa3,ddalthorp
 eodhdR2,eodhistoricaldata
 eoffice,guokai8
 eoR,rwalke
+eorscope,cran
 epade,andreass23
 epair,ropensci
 epandist,cran
@@ -7547,9 +7554,10 @@ evmr,yire-shin
 evoFE,tanopereira
 evola,covaruber
 evolMap,modesto-escobar
-evolqg,lem-usp
+evolqg,diogro
 evolution,strategicprojects
 EvolutionaryGames,jhstaudacher
+evolvability,ghbolstad
 evolved,mjanuario
 evoper,antonio-pgarcia
 EvoPhylo,tiago-simoes
@@ -8221,6 +8229,7 @@ finalsize,epiverse-trace
 FinAna,peteryinr
 FinanceGraphs,derekholmes0
 FinancialInstrument,justinmshea
+financialinstrumentsaccounting,rds0001
 FinancialMath,cran
 finbif,luomus
 FinCal,felixfan
@@ -8925,7 +8934,6 @@ FuzzyPovertyR,airdede
 FuzzyQ,ligophorus
 FuzzyR,cran
 FuzzyRandom,gunjanaggrwal
-fuzzyRankTests,cran
 FuzzyResampling,mroman-ibs
 fuzzySim,ambarbosa
 FuzzySimRes,mroman-ibs
@@ -8969,7 +8977,7 @@ GAGAs,cran
 GAGBLUP,cran
 gage,bioc
 gageRR,warrenjonahb
-GAIPE,yao5566
+GAIPE,zaiyaolin-collab
 galah,atlasoflivingaustralia
 GALAHAD,rfeissiv
 galamm,ropensci
@@ -9447,6 +9455,7 @@ geoR,paulojus
 GeoRange,jamestboyle
 georefar,datosgobar
 georefdatar,abuseki
+georgiacivicdata,shanejorr
 georob,cran
 geos,paleolimbot
 geoSAE,ketutdika
@@ -11535,6 +11544,7 @@ ideanet,tom-wolff
 IDEATools,davidcarayon
 idefix,traets
 idendr0,tsieger
+identifix,matthiaspucher
 IdeoViz,bioc
 ider,hinohide
 IDetect,anastasiou-andreas
@@ -11829,6 +11839,7 @@ iNEXT,annechao
 iNEXT.3D,annechao
 iNEXT.4steps,kaihsianghu
 iNEXT.beta3D,annechao
+infectionIndex,cran
 infectiousR,lightbluetitan
 infer,tidymodels
 infercnv,bioc
@@ -15346,7 +15357,6 @@ MolgenisAuth,molgenis
 MOLHD,ruizhehou
 MOM,pgmstat04
 MOMA,bioc
-mombf,davidrusi
 momentchi2,cran
 momentfit,pchausse
 moments,luqqe
@@ -16222,6 +16232,7 @@ ndl,dernarr
 NDP,kartikeyabolar
 NDPalette,yelleknek
 ndtv,statnet
+NEArender,andreyalexeyenko
 nearfar,joerigdon
 neat,m-signo
 neatmaps,philboileau
@@ -16348,6 +16359,7 @@ NetworkDistance,kisungyou
 networkDynamic,skyebend
 networkDynamicData,skyebend
 NetworkExtinction,derek-corcoran-barrios
+networkflow,agoutsmedt
 networkformat,jessebrandtdata
 NetworkInference,desmarais-lab
 networkLite,epimodel
@@ -22326,6 +22338,7 @@ RTFA,cran
 RTFBoost,cran
 rtForecastEval,chikuang
 RtForecastR,rajsubediresearch
+rtfqc,xianhuazeng
 rTG,jernejjevsenak
 rtgstat,selesnow
 Rthingsboard,ddorch
@@ -25051,6 +25064,7 @@ standrecon,kriggithub
 StanHeaders,stan-dev
 staninside,medewitt
 StanMoMo,kabarigou
+stanSPsurv,sergio-bejar
 stantargets,ropensci
 stanza,florianschwendinger
 stapler,muschellij2
@@ -25070,6 +25084,7 @@ starry,joe-chelladurai
 stars,r-spatial
 starschemar,josesamos
 starsExtra,michaeldorman
+staRsom,matthiaspucher
 starsTileServer,bartk
 STARTdesign,haoluns
 starter,ddsjoberg
@@ -27393,6 +27408,7 @@ unpivotr,nacnudus
 UnplanSimon,cran
 unrepx,rvlenth
 unrtf,ropensci
+unscvetoes,magnus-lundgren
 unstruwwel,stefanieschneider
 unsum,lhdjung
 unsurv,ielbadisy
@@ -28115,6 +28131,7 @@ WeightSVM,zjph602xtc
 weird,robjhyndman
 weirs,wasquith
 weitrix,bioc
+welo,vincenzocandila
 WeMix,american-institutes-for-research
 wesanderson,karthik
 Westerlund,bosco-hung
@@ -28515,7 +28532,7 @@ yatah,abichat
 YatchewTest,cran
 YatesAlgo.FactorialExp.SR,roy-sr-007
 ycevo,bonsook
-YEAB,cran
+YEAB,jealcalat
 yesno,poissonconsulting
 yfhist,jasonjfoster
 yfinancer,gacolitti
@@ -28643,6 +28660,7 @@ zuhtml,pedrobtz
 zujson,pedrobtz
 zukomp,pedrobtz
 zumime,pedrobtz
+zuproto,pedrobtz
 zutoml,pedrobtz
 zuxml,pedrobtz
 zuyaml,pedrobtz

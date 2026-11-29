@@ -1,7 +1,17 @@
 [
   {
+    "package": "identifix",
+    "maintainer": "Matthias Pucher <matthias.pucher@ecosight.at>",
+    "url": "https://github.com/matthiaspucher/identifix"
+  },
+  {
     "package": "staRdom",
     "maintainer": "Matthias Pucher <matthias.pucher@ecosight.at>",
     "url": "https://github.com/matthiaspucher/stardom"
+  },
+  {
+    "package": "staRsom",
+    "maintainer": "Matthias Pucher <matthias.pucher@ecosight.at>",
+    "url": "https://github.com/matthiaspucher/starsom"
   }
 ]
