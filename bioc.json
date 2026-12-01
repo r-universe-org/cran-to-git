@@ -631,6 +631,12 @@
     "registry": "bioc"
   },
   {
+    "package": "arrays",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/arrays",
+    "registry": "bioc"
+  },
+  {
     "package": "ARRmNormalization",
     "maintainer": "Jean-Philippe Fortin <jfortin@jhsph.edu>",
     "url": "https://git.bioconductor.org/packages/ARRmNormalization",
@@ -2222,6 +2228,12 @@
     "registry": "bioc"
   },
   {
+    "package": "chipseqDB",
+    "maintainer": "Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>",
+    "url": "https://git.bioconductor.org/packages/chipseqDB",
+    "registry": "bioc"
+  },
+  {
     "package": "ChIPseqR",
     "maintainer": "Peter Humburg <peter.humburg@gmail.com>",
     "url": "https://git.bioconductor.org/packages/ChIPseqR",
@@ -2776,7 +2788,7 @@
   },
   {
     "package": "consensusOV",
-    "maintainer": "ERROR",
+    "maintainer": "Benjamin Haibe-Kains <benjamin.haibe.kains@utoronto.ca>",
     "url": "https://github.com/bhklab/consensusov",
     "registry": "bioc"
   },
@@ -3048,6 +3060,12 @@
     "package": "csaw",
     "maintainer": "Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>",
     "url": "https://git.bioconductor.org/packages/csaw",
+    "registry": "bioc"
+  },
+  {
+    "package": "csawUsersGuide",
+    "maintainer": "Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>",
+    "url": "https://git.bioconductor.org/packages/csawUsersGuide",
     "registry": "bioc"
   },
   {
@@ -3436,7 +3454,7 @@
   },
   {
     "package": "deepSNV",
-    "maintainer": "ERROR",
+    "maintainer": "Moritz Gerstung <moritz.gerstung@ebi.ac.uk>",
     "url": "https://git.bioconductor.org/packages/deepSNV",
     "registry": "bioc"
   },
@@ -4191,6 +4209,12 @@
     "registry": "bioc"
   },
   {
+    "package": "EGSEA123",
+    "maintainer": "Matthew Ritchie <mritchie@wehi.edu.au>",
+    "url": "https://git.bioconductor.org/packages/EGSEA123",
+    "registry": "bioc"
+  },
+  {
     "package": "eiR",
     "maintainer": "Thomas Girke <thomas.girke@ucr.edu>",
     "url": "https://github.com/girke-lab/eir",
@@ -4527,6 +4551,12 @@
     "registry": "bioc"
   },
   {
+    "package": "ExpHunterSuite",
+    "maintainer": "James Perkins <jimrperkins@gmail.com>",
+    "url": "https://git.bioconductor.org/packages/ExpHunterSuite",
+    "registry": "bioc"
+  },
+  {
     "package": "ExploreModelMatrix",
     "maintainer": "Charlotte Soneson <charlottesoneson@gmail.com>",
     "url": "https://github.com/csoneson/exploremodelmatrix",
@@ -4554,6 +4584,12 @@
     "package": "ExpressionAtlas",
     "maintainer": "Iris Yu <irisyu@ebi.ac.uk>",
     "url": "https://github.com/ebi-gene-expression-group/bioconductor-expressionatlas",
+    "registry": "bioc"
+  },
+  {
+    "package": "ExpressionNormalizationWorkflow",
+    "maintainer": "Karthikeyan Murugesan <karthikeyanm60@yahoo.com>",
+    "url": "https://git.bioconductor.org/packages/ExpressionNormalizationWorkflow",
     "registry": "bioc"
   },
   {
@@ -4941,6 +4977,12 @@
     "registry": "bioc"
   },
   {
+    "package": "fluentGenomics",
+    "maintainer": "Stuart Lee <stuart.andrew.lee@gmail.com>",
+    "url": "https://github.com/sa-lee/fluentgenomics",
+    "registry": "bioc"
+  },
+  {
     "package": "fmcsR",
     "maintainer": "Thomas Girke <thomas.girke@ucr.edu>",
     "url": "https://github.com/girke-lab/fmcsr",
@@ -5313,6 +5355,12 @@
     "registry": "bioc"
   },
   {
+    "package": "generegulation",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/generegulation",
+    "registry": "bioc"
+  },
+  {
     "package": "geneRxCluster",
     "maintainer": "Charles Berry <ccberry@ucsd.edu>",
     "url": "https://git.bioconductor.org/packages/geneRxCluster",
@@ -5520,6 +5568,12 @@
     "package": "GeomxTools",
     "maintainer": "Maddy Griswold <mgriswold@nanostring.com>",
     "url": "https://git.bioconductor.org/packages/GeomxTools",
+    "registry": "bioc"
+  },
+  {
+    "package": "GeoMxWorkflows",
+    "maintainer": "Maddy Griswold <mgriswold@nanostring.com>",
+    "url": "https://git.bioconductor.org/packages/GeoMxWorkflows",
     "registry": "bioc"
   },
   {
@@ -6312,6 +6366,12 @@
     "package": "hierinf",
     "maintainer": "Claude Renaux <renaux@stat.math.ethz.ch>",
     "url": "https://git.bioconductor.org/packages/hierinf",
+    "registry": "bioc"
+  },
+  {
+    "package": "highthroughputassays",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/highthroughputassays",
     "registry": "bioc"
   },
   {
@@ -7266,6 +7326,12 @@
     "package": "Lheuristic",
     "maintainer": "Sanchez Pla Alex <asanchez@ub.edu>",
     "url": "https://github.com/aspresearch/lheuristic",
+    "registry": "bioc"
+  },
+  {
+    "package": "liftOver",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/liftOver",
     "registry": "bioc"
   },
   {
@@ -8548,7 +8614,7 @@
   },
   {
     "package": "MOFA2",
-    "maintainer": "ERROR",
+    "maintainer": "Ricard Argelaguet <ricard.argelaguet@gmail.com>",
     "url": "https://github.com/biofam/mofa2",
     "registry": "bioc"
   },
@@ -11650,6 +11716,24 @@
     "registry": "bioc"
   },
   {
+    "package": "rnaseqDTU",
+    "maintainer": "Michael Love <michaelisaiahlove@gmail.com>",
+    "url": "https://github.com/thelovelab/rnaseqdtu",
+    "registry": "bioc"
+  },
+  {
+    "package": "rnaseqGene",
+    "maintainer": "Michael Love <michaelisaiahlove@gmail.com>",
+    "url": "https://github.com/thelovelab/rnaseqgene",
+    "registry": "bioc"
+  },
+  {
+    "package": "RnaSeqGeneEdgeRQL",
+    "maintainer": "Yunshun Chen <yuchen@wehi.edu.au>",
+    "url": "https://git.bioconductor.org/packages/RnaSeqGeneEdgeRQL",
+    "registry": "bioc"
+  },
+  {
     "package": "RNASeqPower",
     "maintainer": "Terry M Therneau <therneau.terry@mayo.edu>",
     "url": "https://git.bioconductor.org/packages/RNASeqPower",
@@ -12046,6 +12130,12 @@
     "registry": "bioc"
   },
   {
+    "package": "savingBiocObjects",
+    "maintainer": "Michael Love <michaelisaiahlove@gmail.com>",
+    "url": "https://github.com/mikelove/savingbiocobjects",
+    "registry": "bioc"
+  },
+  {
     "package": "SBGNview",
     "maintainer": "Weijun Luo <luo_weijun@yahoo.com>",
     "url": "https://github.com/datapplab/sbgnview",
@@ -12065,7 +12155,7 @@
   },
   {
     "package": "SC3",
-    "maintainer": "ERROR",
+    "maintainer": "Vladimir Kiselev <vladimir.yu.kiselev@gmail.com>",
     "url": "https://github.com/hemberg-lab/sc3",
     "registry": "bioc"
   },
@@ -12335,7 +12425,7 @@
   },
   {
     "package": "scmap",
-    "maintainer": "ERROR",
+    "maintainer": "Vladimir Kiselev <vladimir.yu.kiselev@gmail.com>",
     "url": "https://github.com/hemberg-lab/scmap",
     "registry": "bioc"
   },
@@ -12682,6 +12772,12 @@
     "registry": "bioc"
   },
   {
+    "package": "seqpac",
+    "maintainer": "Alessandro Gozzo <alessandro.gozzo@liu.se>",
+    "url": "https://github.com/oestlab/seqpac",
+    "registry": "bioc"
+  },
+  {
     "package": "seqPattern",
     "maintainer": "Vanja Haberle <vanja.haberle@gmail.com>",
     "url": "https://git.bioconductor.org/packages/seqPattern",
@@ -12709,6 +12805,12 @@
     "package": "Seqtometry",
     "maintainer": "Robert Kousnetsov <robert.kousnetsov@health.slu.edu>",
     "url": "https://github.com/hawigerlab/seqtometry",
+    "registry": "bioc"
+  },
+  {
+    "package": "sequencing",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/sequencing",
     "registry": "bioc"
   },
   {
@@ -12995,7 +13097,7 @@
   },
   {
     "package": "singscore",
-    "maintainer": "ERROR",
+    "maintainer": "Malvika Kharbanda <kharbanda.m@wehi.edu.au>",
     "url": "https://github.com/davislaboratory/singscore",
     "registry": "bioc"
   },
@@ -14701,6 +14803,12 @@
     "package": "VariantFiltering",
     "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
     "url": "https://github.com/rcastelo/variantfiltering",
+    "registry": "bioc"
+  },
+  {
+    "package": "variants",
+    "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+    "url": "https://git.bioconductor.org/packages/variants",
     "registry": "bioc"
   },
   {

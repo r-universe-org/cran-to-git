@@ -976,6 +976,7 @@ arrayhelpers,r-forge
 arrayMvout,bioc
 arrayQuality,bioc
 arrayQualityMetrics,bioc
+arrays,bioc
 arrg,jonclayden
 ARRmNormalization,bioc
 arrow,apache
@@ -3467,6 +3468,7 @@ ChIPpeakAnno,bioc
 ChIPQC,bioc
 ChIPseeker,bioc
 chipseq,bioc
+chipseqDB,bioc
 ChIPseqR,bioc
 ChIPsim,bioc
 chirps,ropensci
@@ -4906,6 +4908,7 @@ csa,imarkonis
 csalert,raubreywhite
 csampling,alessandrabrazzale
 csaw,bioc
+csawUsersGuide,bioc
 csbewma,fmurital
 CsChange,marsdu1989
 csci,michaelfay-niaid
@@ -6488,6 +6491,7 @@ DTAXG,marsdu1989
 dTBM,jhu267
 dtComb,gokmenzararsiz
 DTComPair,chstock
+DtD,boennecd
 DTDA,carlammoreira
 DTDA.cif,sidoruvigo
 DTDA.ni,sidoruvigo
@@ -6946,6 +6950,7 @@ EGRET,doi-usgs
 EGRETci,doi-usgs
 EGRNi,chiranjibsbioinfo
 EGSEA,bioc
+EGSEA123,bioc
 eGST,arunabhacodes
 eha,goranbrostrom
 ehaGoF,agulb
@@ -7657,6 +7662,7 @@ ExperimentSubset,bioc
 ExpertChoice,jedstephens
 expertsurv,cran
 ExpGenetic,w123yu
+ExpHunterSuite,bioc
 expint,vigou3
 expirest,piusdahinden
 explainer,persimune
@@ -7682,6 +7688,7 @@ expperm,benowell
 ExpRep,cran
 ExpressionAtlas,bioc
 ExpressionCellNet,ehsankeramatii
+ExpressionNormalizationWorkflow,bioc
 expSBM,riccardorastelli
 expsmooth,robjhyndman
 expss,gdemin
@@ -7897,6 +7904,7 @@ FastBandChol,cran
 fastbeta,davidearn
 fastbioclim,gepinillab
 fastcluster,dmuellner
+fastcmprsk,erickawaguchi
 fastconley,rbluhm
 fastcox,archer-yang-lab
 fastcpd,doccstat
@@ -8490,6 +8498,7 @@ flps,sooyongl
 FLR,consmavr
 flsa,hhoeflin
 FLSSS,whateverliu
+fluentGenomics,bioc
 fluffy,lj-jenkins
 Fluidigm,fischuu
 fluidsynth,ropensci
@@ -9286,6 +9295,7 @@ GenerateIndexPedigree,katelynqueen98
 generator,paulhendricks
 geneRecommender,bioc
 GeneRegionScan,bioc
+generegulation,bioc
 GenericML,mwelz
 generics,r-lib
 geneRxCluster,bioc
@@ -9443,6 +9453,7 @@ geomorphR,makijota
 geomtextpath,allancameron
 geomultistar,josesamos
 GeomxTools,bioc
+GeoMxWorkflows,bioc
 geonames,ropensci
 geonapi,eblondel
 geonetwork,famuvie
@@ -10824,7 +10835,7 @@ hdcate,cran
 hdcce,rueckerm
 HDCD,cran
 HDclassif,lrberge
-HDcpDetect,natasha-stewart
+HDcpDetect,cran
 hdcuremodels,ropensci
 HDCurves,cran
 hdd,lrberge
@@ -11052,6 +11063,7 @@ highOrderPortfolios,dppalomar
 highr,yihui
 highriskzone,cran
 highs,roigrp
+highthroughputassays,bioc
 hightR,yongwoo-eg-kim
 highTtest,sth1402
 higrad,captainyc
@@ -11228,6 +11240,7 @@ hscovar,wittenburg
 hSDM,ghislainv
 hse,rolfturner
 hsem,rezzy94
+hsemx,rezzy94
 hset,cran
 HSEtest,marsdu1989
 hsphase,cran
@@ -11843,7 +11856,7 @@ iNEXT,annechao
 iNEXT.3D,annechao
 iNEXT.4steps,kaihsianghu
 iNEXT.beta3D,annechao
-infectionIndex,cran
+infectionIndex,cbraganca-sys
 infectiousR,lightbluetitan
 infer,tidymodels
 infercnv,bioc
@@ -12287,7 +12300,7 @@ iterpc,randy3k
 itertools,steveweston
 itertools2,ramhiser
 itmsa,stscl
-ITNr,matt-smith430
+ITNr,cran
 itol.toolkit,tongzhou2017
 iTOP,nanne-aben
 iTOS,rosenbap
@@ -13161,6 +13174,7 @@ lexicon,trinker
 lexiconPT,sillasgonzaga
 LexisNexisTools,jbgruber
 LexisPlotR,ottlngr
+LexOPS,jackedtaylor
 lexRankr,adamspannbauer
 lexsync,pablobernabeu
 lfa,bioc
@@ -13227,6 +13241,7 @@ Lifertable,cran
 LifeTableBuilder,almarazkrae-4081
 LifeTableFertility,almarazkrae-4081
 liftLRD,cran
+liftOver,bioc
 liftr,nanxstats
 LiftTest,cran
 lifx,mabafaba
@@ -13645,7 +13660,7 @@ lsa,fwild
 LSAfun,fguenther
 LSAMBA,aurianegbt
 LSAmitR,thkiefer
-lsasim,tmatta
+lsasim,lsasim
 LSD,birdumbrella
 LSDinterface,santannaks
 LSDirf,santannaks
@@ -17027,7 +17042,6 @@ Ohit,cran
 oHMMed,lynettecaitlin
 ohoegdm,tmsalab
 OHPL,nanxstats
-ohsome,giscience
 ohun,ropensci
 ohvbd,fwimp
 oii,computermacgyver
@@ -18704,7 +18718,7 @@ poissoned,coolbutuseless
 PoissonMultinomial,yili-hong
 PoissonPCA,tjk23
 poissonreg,tidymodels
-poissonsuperlearner,cran
+poissonsuperlearner,gpitt71
 poistweedie,cran
 pokemon,williamorim
 PolarCAP,imehlhaff
@@ -21666,6 +21680,9 @@ RNAsense,bioc
 rnaSentry,bioc
 rnaseqcomp,bioc
 RNAseqCovarImpute,bioc
+rnaseqDTU,bioc
+rnaseqGene,bioc
+RnaSeqGeneEdgeRQL,bioc
 RNAseqNet,cran
 RNASeqPower,bioc
 RNAseqQC,frederikziebell
@@ -22754,6 +22771,7 @@ satuRn,bioc
 SaturnCoefficient,davidechicco
 SAutomata,cran
 SAVER,nzhanglab
+savingBiocObjects,bioc
 savonliquide,feddelegrand7
 savvyGLM,ziwei-chenchen
 savvyPR,ziwei-chenchen
@@ -22944,6 +22962,7 @@ sciRmdTheme,oobianom
 scISR,duct317
 scistreer,kharchenkolab
 scitb,dege857
+scITD,evanbiederstedt
 SciViews,sciviews
 scLANE,bioc
 scLang,bioc
@@ -23174,6 +23193,7 @@ seekr,smartiing
 seer,thiyangt
 SEERaBomb,radivot
 seewave,jeromeecoac
+seg,syunhong
 segclust2d,rpatin
 SegCorr,cran
 segen,pigian
@@ -23358,6 +23378,7 @@ seqminer,zhanxw
 seqmon,cran
 SeqNet,tgrimes
 seqout,saketlab
+seqpac,bioc
 seqPattern,bioc
 seqRdna,bioc
 seqsetvis,bioc
@@ -23369,6 +23390,7 @@ Seqtometry,bioc
 seqtrie,traversc
 sequenceR,benrenard
 SequenceSpikeSlab,tverven
+sequencing,bioc
 Sequential,cran
 sequential.pops,rincondf
 SequentialDesign,cran
@@ -23611,7 +23633,7 @@ shinyglide,juba
 shinyGovstyle,dfe-analytical-services
 shinyHeatmaply,yonicd
 shinyhelper,cwthom
-shinyHierarchy,devmazter92
+shinyHierarchy,luisr353
 shinyHugePlot,jtagusari
 shinyInvoice,fernandoroa
 shinyIRT,huseyinyildiz35
@@ -24176,7 +24198,7 @@ smlmkalman,andi-buist
 SMLoutliers,siddjain24
 SMM,nicolasv-dev
 SMMAL,hjmarquis
-smmR,corentin-dev
+smmR,nicolasv-dev
 SMMT,valvaletl
 SMNCensReg,cran
 SMNlmec,kelinzhong
@@ -24517,6 +24539,7 @@ sparsio,rexyai
 sparta,mlindsk
 SPARTAAS,cran
 sparvaride,hdarjus
+SPAS,cschwarz-stat-sfu-ca
 spaSim,bioc
 spass,cran
 spatbiome,asmita112358
@@ -25571,6 +25594,7 @@ surveySimR,nobinstat
 SurveySolutionsAPIv2,michael-cw
 SurveyStat,aliawan4027
 surveytable,cdcgov
+surveytidy,jdenn0514
 surveyverse,bschneidr
 surveyvoi,prioritizr
 SurvGME,lchen723
@@ -27598,6 +27622,7 @@ variancePartition,bioc
 VariantAnnotation,bioc
 VariantExperiment,bioc
 VariantFiltering,bioc
+variants,bioc
 variantspark,cran
 VariantTools,bioc
 variationalDCM,khijikata
@@ -28163,6 +28188,7 @@ whalestrike,dankelley
 whapi,strategicprojects
 WhatIf,iqss
 whatifbandit,noch05
+whatsnew,sanofi-public
 WhatsR,gesiscss
 whatthreewords,davidasmith
 wheatmap,zwdzwd
@@ -28417,7 +28443,7 @@ xegaSelectGene,ageyerschulz
 xemd,averrik
 XeniumIO,bioc
 xenLite,bioc
-xergm.common,leifeld
+xergm.common,cran
 xesreadR,gertjanssenswillen
 Xeva,bioc
 xfun,yihui
