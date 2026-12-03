@@ -2769,6 +2769,12 @@
     "registry": "bioc"
   },
   {
+    "package": "conformeR",
+    "maintainer": "Justine Leclerc <justine.leclerc@usz.ch>",
+    "url": "https://github.com/juslecl/conformer",
+    "registry": "bioc"
+  },
+  {
     "package": "consensus",
     "maintainer": "Tim Peters <t.peters@garvan.org.au>",
     "url": "https://git.bioconductor.org/packages/consensus",
@@ -6207,6 +6213,12 @@
     "registry": "bioc"
   },
   {
+    "package": "hcocena",
+    "maintainer": "Thomas Ulas <t.ulas@uni-bonn.de>",
+    "url": "https://github.com/biocompnet/hcocena",
+    "registry": "bioc"
+  },
+  {
     "package": "HDF5Array",
     "maintainer": "Hervé Pagès <hpages.on.github@gmail.com>",
     "url": "https://github.com/bioconductor/hdf5array",
@@ -7470,6 +7482,12 @@
     "package": "LoomExperiment",
     "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
     "url": "https://git.bioconductor.org/packages/LoomExperiment",
+    "registry": "bioc"
+  },
+  {
+    "package": "loopQTL",
+    "maintainer": "Rhie Lab at the University of Southern California <rhielab@gmail.com>",
+    "url": "https://github.com/rhielab/loopqtl",
     "registry": "bioc"
   },
   {
@@ -13417,6 +13435,12 @@
     "package": "spatialHeatmap",
     "maintainer": "Jianhai Zhang <jzhan067@ucr.edu>",
     "url": "https://github.com/jianhaizhang/spatialheatmap",
+    "registry": "bioc"
+  },
+  {
+    "package": "spatialLagGLM",
+    "maintainer": "Sahal Paladan <sahalpaladan@gmail.com>",
+    "url": "https://github.com/sahalpaladan/spatiallagglm",
     "registry": "bioc"
   },
   {

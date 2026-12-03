@@ -4334,6 +4334,7 @@ conformalInference.fd,paolo-vergo
 conformalInference.multi,paolo-vergo
 conformalpvalue,chhavi-tyagi
 ConformalSmallest,elsa-yang98
+conformeR,bioc
 confoundvis,subirhait
 confreq,jhhmuc
 ConfusionTableR,cran
@@ -5024,7 +5025,7 @@ cudaverse,cudaverse
 CUFF,giguerch
 cumba,geomodellab
 CUMP,cran
-cumprinc,jcrichardson617
+cumprinc,jasonrichardsonc
 cumulcalib,resplab
 CUNYsports,nyc-open-data-lab
 cuperdec,jfy133
@@ -8224,7 +8225,7 @@ filematrix,andreyshabalin
 filenamer,djhshih
 files,gitronald
 filesstrings,rorynolan
-FILEST,cran
+FILEST,kridsadakorn
 filling,kisungyou
 fillpattern,cmmr
 fillr,jelger12
@@ -9576,6 +9577,7 @@ gfpop,vrunge
 GFT,reinhardhansen
 gfunctions,gsucarrat
 gg.gap,chrislou-bioinfo
+gg.sn,cran
 gg1d,selkamand
 gg4way,bioc
 ggadjustedforest,kriz98
@@ -10817,6 +10819,7 @@ hclust1d,szymonnowakowski
 hclusteasy,tsukubai
 hclustTeach,cran
 HCmodelSets,hhhelfer
+hcocena,bioc
 HCPclust,judywangstat
 HCR,jie-qiao
 hcruR,mumbarkar
@@ -10835,7 +10838,7 @@ hdcate,cran
 hdcce,rueckerm
 HDCD,cran
 HDclassif,lrberge
-HDcpDetect,cran
+HDcpDetect,natasha-stewart
 hdcuremodels,ropensci
 HDCurves,cran
 hdd,lrberge
@@ -12300,7 +12303,7 @@ iterpc,randy3k
 itertools,steveweston
 itertools2,ramhiser
 itmsa,stscl
-ITNr,cran
+ITNr,matt-smith430
 itol.toolkit,tongzhou2017
 iTOP,nanne-aben
 iTOS,rosenbap
@@ -13594,6 +13597,7 @@ loon.tourr,z267xu
 LoopAnalyst,alexisdinno
 LoopDetectR,kathbaum
 loopevd,julianog
+loopQTL,bioc
 LoopRig,hmaan5
 LOPART,tdhock
 lorad,amilkey1
@@ -16943,6 +16947,7 @@ OBMbpkg,john-snyder
 obr,charlescoverdale
 obrasgovr,strategicprojects
 OBRE,cran
+obrotomierz,rafs-lab
 Observation,paulhibbing
 observationalBlocks,kkbrum
 OBsMD,cran
@@ -18173,6 +18178,7 @@ pewdata,fsolt
 pexm,vdinizm
 pez,willpearse
 pfamAnalyzeR,bioc
+pfandbriefcalc,rds0001
 PFCI,djghosh1123
 pfclust,cran
 pfica,marcvidalbadia
@@ -20912,7 +20918,7 @@ rehh.data,mgautierinra
 ReinforcementLearning,nproellochs
 ReIns,treynkens
 reinstallr,calligross
-reintervals,percevalsondag
+reintervals,cran
 relaimpo,ugroempi
 relatable,domjarkey
 relations,kurthornik
@@ -23225,7 +23231,7 @@ SEL,bbnkmp
 selcorr,marcoegv
 Select,cran
 selecta,phmcc
-selectapref,jcrichardson617
+selectapref,jasonrichardsonc
 SelectBoost,fbertran
 SelectBoost.beta,fbertran
 SelectBoost.FDA,fbertran
@@ -24079,6 +24085,7 @@ sksr,larshernandez
 skylight,bluegreen-labs
 skymodelr,tylermorganwall
 skynet,ropensci
+skyscapeR,stonexsky
 skytrackr,bluegreen-labs
 slackr,mrkaye97
 slalom,bioc
@@ -24585,6 +24592,7 @@ SpatialInference,axlehner
 spatialising,nowosad
 SpatialKDE,jancaha
 spatialkit,elkronos
+spatialLagGLM,bioc
 SpatialML,cran
 SpatialNP,cran
 SpatialOmicsOverlay,bioc
@@ -24829,6 +24837,7 @@ splutil,sykdomspulsen
 spm,jinli22
 spm2,jinli22
 spMaps,rte-antares-rpackage
+spmboost,larsknieper
 spMC,drwolf85
 spmixW,muswaseja92
 spmodel,usepa
@@ -27146,6 +27155,7 @@ TSTutorial,cran
 tsutils,trnnick
 TSVC,jmober
 tsvio,md-anderson-bioinformatics
+tsvisibility,cran
 tsviz,xtreamsrl
 tsvr,reumandc
 tswge,bsnatr
@@ -27410,6 +27420,7 @@ uniqtag,sjackman
 Uniquorn,bioc
 uniReg,cran
 unisensR,unisens
+unisono,baumhakel
 Unitary,cran
 UnitCircle,berrij
 unitcm,zx122ty
@@ -27907,6 +27918,7 @@ volesti,vfisikop
 volker,strohne
 volrisk,taku1094
 voluModel,hannahlowens
+volumr,datalab-icman
 VoronoiBiomedPlot,cran
 voronoifortune,emmanuelparadis
 voronoiTreemap,urosconf
@@ -28443,7 +28455,7 @@ xegaSelectGene,ageyerschulz
 xemd,averrik
 XeniumIO,bioc
 xenLite,bioc
-xergm.common,cran
+xergm.common,leifeld
 xesreadR,gertjanssenswillen
 Xeva,bioc
 xfun,yihui
