@@ -685,12 +685,6 @@
     "subdir": "pkg/stops"
   },
   {
-    "package": "surveillance",
-    "maintainer": "Sebastian Meyer <seb.meyer@fau.de>",
-    "url": "https://github.com/r-forge/surveillance",
-    "subdir": "pkg"
-  },
-  {
     "package": "survey",
     "maintainer": "\"Thomas Lumley\" <t.lumley@auckland.ac.nz>",
     "url": "https://github.com/r-forge/r-survey",
