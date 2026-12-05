@@ -3049,6 +3049,7 @@ causalHyperGraph,mathiasambuehl
 CausalImpact,google
 causaljudgment,tadegquillien
 CausalLoopAnalytics,vinodhpmd
+CausalMBSTS,fmenchetti
 causalMed,adayim
 CausalMetaR,ly129
 CausalMixGPD,arnabaich96
@@ -7543,6 +7544,7 @@ eventreport,sebastianvanbaalen
 eventstream,sevvandi
 EventStudy,sipemu
 eventstudyr,jmslab
+eventsurvey,yhoriuchi
 eventTrack,numbersman77
 EventWinRatios,daewoopak
 evesim,evolandeco
@@ -9030,6 +9032,7 @@ gamma,crp2a
 GammaFrailty,shikhartyagi
 GammaFrailtySPC,shikhartyagi
 gammaFuncModel,patrickmorgenstern
+GammaGammaCov,kaloklee
 Gammareg,cran
 gammi,cran
 gammSlice,mattwand
@@ -13791,7 +13794,7 @@ MACSQuantifyR,bioc
 MACSr,bioc
 mactivate,davezes
 maczic,nancyfcheng
-MAd,acdelre
+MAd,cran
 mada,r-forge
 maddison,expersso
 MaddisonData,sbgraves237
@@ -13933,6 +13936,7 @@ Mapinguari,gabrielhoc
 mapiso,riatelab
 maplamina,jhumbl
 maplegend,riatelab
+maplore,jmtocho
 mapme.biodiversity,mapme-initiative
 mapmetadata,ropensci
 mapmisc,eborgnine
@@ -15950,7 +15954,7 @@ MultivariateRandomForest,razrahman
 MultivariateTrendAnalysis,cran
 multivarious,bbuchsbaum
 multivator,robinhankin
-multiverse,mucollective
+multiverse,abhsarma
 multiview,bnaras
 multiwave,cran
 multiway,cran
@@ -20596,6 +20600,7 @@ rdcor,cran
 rddapp,felixthoemmes
 rddensity,mdcattaneo
 rddi,dswoulf
+rddinterf,cran
 rddtools,bquast
 rde,kloppen
 rDEA,jaak-s
@@ -21422,6 +21427,7 @@ RiskMap,claudiofronterre
 riskmetric,pharmar
 riskParityPortfolio,dppalomar
 RiskPortfolios,ardiad
+riskpred,jgdowty
 riskPredictClustData,weiliang
 riskRegression,tagteam
 risks,stopsack
@@ -24125,6 +24131,7 @@ slider,r-lib
 slideview,r-spatial
 SlidingWindows,efguedes
 slim,jonjamesjr
+slimeta,rabbee001
 SlimR,zhaoqing-wang
 slingshot,bioc
 slippymath,milesmcbain
@@ -24143,6 +24150,7 @@ slr,doer0
 SLRMss,cran
 SLSEdesign,chikuang
 SLspatial,amalan-constat
+sltree,zhouc-nau
 slurm,tdhock
 slurmR,uscbiostats
 slxr,cwimpy
@@ -24249,6 +24257,7 @@ smriti,xguot
 smrlasso,cran
 sms,dimitrisk
 smsets,ganava4
+smsgora,tekservixhq
 smsncut,cran
 sMSROC,susanadc2009
 smss,jrnold
@@ -24343,6 +24352,7 @@ sofa,ropensci
 Sofi,loerasg
 SoftBart,cran
 softbib,vincentarelbundock
+softcats,mtkurbucz
 SoftClustering,cran
 softImpute,trevorhastie
 softwareRisk,arnaldpuy
@@ -25095,6 +25105,7 @@ staggeredGMM,rishabhbijani
 staggR,chse-ohsu
 stagsynth,cran
 StakeholderAnalysis,cran
+stamp,randrescastaneda
 StAMPP,lpembleton
 stampr,jedalong
 stan4bart,vdorie
@@ -27640,6 +27651,7 @@ variantspark,cran
 VariantTools,bioc
 variationalDCM,khijikata
 varImp,philipppro
+variplex,rheradio
 vaRiskScore,cran
 varitas,cran
 varmapack,jonasson2
@@ -28023,6 +28035,7 @@ warmthcompetence,bushraguenoun
 WARN,tsutatsuta
 WarnEpi,pan-mingyue
 warp,davisvaughan
+waservix,tekservixhq
 washdata,katilingban
 washeR,cran
 washi,wa-department-of-agriculture
@@ -28707,10 +28720,12 @@ zuexact,pedrobtz
 zufast,pedrobtz
 zufft,pedrobtz
 zuhtml,pedrobtz
+zuhttp,pedrobtz
 zujson,pedrobtz
 zukomp,pedrobtz
 zumime,pedrobtz
 zuproto,pedrobtz
+zusbml,pedrobtz
 zutoml,pedrobtz
 zuxml,pedrobtz
 zuyaml,pedrobtz
