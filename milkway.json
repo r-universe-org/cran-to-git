@@ -8,5 +8,11 @@
     "package": "rpic",
     "maintainer": "André Leite <leite@castlab.org>",
     "url": "https://github.com/milkway/rpic-r"
+  },
+  {
+    "package": "spice",
+    "maintainer": "André Leite <leite@castlab.org>",
+    "url": "https://github.com/milkway/dune",
+    "subdir": "r"
   }
 ]
