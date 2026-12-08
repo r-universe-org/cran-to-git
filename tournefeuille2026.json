@@ -1,5 +1,10 @@
 [
   {
+    "package": "BsplineQuantReg",
+    "maintainer": "Alexandre Abbes <alexandre.abbes@proton.me>",
+    "url": "https://codeberg.org/alexandreabbes/bsplinequantreg"
+  },
+  {
     "package": "BsplineQuantRegGui",
     "maintainer": "Alexandre Abbes <alexandre.abbes@proton.me>",
     "url": "https://github.com/cran/BsplineQuantRegGui"

@@ -1912,6 +1912,7 @@ BiasedUrn,agnerf
 biasProxyR,aamnanaveed
 bib2df,ropensci
 biblio,kamapu
+bibliolatam,bran-org
 bibliometrix,massimoaria
 bibliometrixData,massimoaria
 biblionetwork,agoutsmedt
@@ -2645,7 +2646,7 @@ BSPBSS,benwu233
 bspcov,statjs
 bspec,christianroever
 bspline,mathscell
-BsplineQuantReg,alexandreabbes
+BsplineQuantReg,tournefeuille2026
 BsplineQuantRegGui,tournefeuille2026
 bsplus,ijlyttle
 bspm,cran4linux
@@ -3221,6 +3222,7 @@ CellMixS,bioc
 cellNexus,bioc
 CellNOptR,bioc
 cellOrigins,davidhmolnar
+cellpaintr,bioc
 cellranger,rsheets
 cellscape,bioc
 cellsynth,martynk
@@ -6030,6 +6032,7 @@ discursive,pwkraft
 disdat,rvalavi
 diseasemapping,eborgnine
 diseasystore,ssi-dk
+DisentFunSpaces,funtraits
 DisimForMixed,cran
 DisImpact,vinhdizzo
 dismo,rspatial
@@ -6649,6 +6652,7 @@ eaf,mlopez-ibanez
 Eagle,r-forge
 eam,y-guang
 eAnalytics,paulgovan
+eansearch,eansearch
 earlygating,el-meyer
 earlyR,reconhub
 earth,stephenmilborrow
@@ -6978,6 +6982,7 @@ EIEntropy,sfrana-prog
 eiExpand,rachel-carroll
 eigencore,bbuchsbaum
 eigenmodel,pdhoff
+eigentrail,trompettemarine
 eiIT,cran
 eikosograms,rwoldford
 eimpute,gaozhe33
@@ -7076,6 +7081,7 @@ emdist,s-u
 EMDomics,bioc
 EMDSSAForecast,cran
 EMDSVRhybrid,cran
+emeans,edelweiss611428
 ememax,celaeno1017
 emery,therealcfdrake
 emf,temp20250212
@@ -7755,7 +7761,6 @@ ezcox,shixiangwang
 ezCutoffs,bschmalbach
 ezec,grunwaldlab
 ezECM,lanl
-EZFragility,jiefei-wang
 EzGP,cran
 ezknitr,ropensci
 ezplot,wkostelecki
@@ -8848,6 +8853,7 @@ FSTpackage,cran
 ftaproxim,haghbinh
 ftDK,mikkelkrogsholm
 ftExtra,atusy
+ftfy,epabarker
 fTrading,cran
 ftrCOOL,sareameri
 ftsa,cran
@@ -10039,6 +10045,7 @@ glmmfields,seananderson
 glmMisrep,pleasedontdothat
 glmmLasso,hoarzpassey
 glmmML,goranbrostrom
+glmmpa,carlieprinster
 glmmPen,hheiling
 glmmrBase,samuel-watson
 glmmrOptim,samuel-watson
@@ -11559,6 +11566,7 @@ idar,cran
 idarps,lionelvoirol
 idbr,walkerke
 IDCard,marsdu1989
+idcheck,gojiplus
 idcnrba,westat-schneider
 IDConverter,wanglabcsu
 IDE,andrewzm
@@ -11840,6 +11848,7 @@ IndexWizard,johannesgeibel
 IndFarmCost,chiranjit4969
 IndGenErrors,cran
 india,faosorios
+indiaFisheries,cran
 IndiAPIs,lightbluetitan
 Indicator,gianmarcoborrata
 indicspecies,emf-creaf
@@ -12464,6 +12473,7 @@ jointCompRisk,cathyzzzhang
 jointDiag,gouypailler
 jointest,livioivil
 JointFPM,entjos
+jointjs,pepijn-devries
 jointMeanCov,mdhornstein
 jointNmix,cran
 jointPm,lbelzile
@@ -12962,7 +12972,7 @@ largecardinals,rds0001
 Largevars,eszter-kiss
 LARisk,jhlee-projects
 lars,trevorhastie
-lasars,cran
+lasars,jessgrim
 LassoBacktracking,rajenshah
 LassoHiDFastGibbs,mjdavoudabadi
 lassoinf,jonathan-taylor-stanford
@@ -13743,6 +13753,7 @@ Luminescence,r-lum
 lunar,cran
 lupa,sebollin
 lutz,ateucher
+luxR,johnkirwan
 luz,mlverse
 luzlogr,bpbond
 LVGP,siyutao2020
@@ -16423,6 +16434,7 @@ neuroim2,bbuchsbaum
 neuroimaGene,xbledsoe
 neuromapr,lcbc-uio
 neuromplex,cran
+neuronsDG,michaelbarkasi
 neuroSCC,iguanamarina
 neuRosim,ktabelow
 neuroUp,eduardklap
@@ -18391,6 +18403,7 @@ PICOTsize,atefehrashidi
 picR,javenrflo
 picreg,vcmaxouuu
 pid,kgdunn
+pidpos,stat-cook
 PIE,misstiny
 piecemaker,macmillancontentscience
 piecemeal,krivit
@@ -18731,6 +18744,7 @@ poisonfrogs,laurenoconnelllab
 poisson.glm.mix,mqbssppe
 PoissonBinomial,fj86
 poissoned,coolbutuseless
+poissonexact,gsk-biostatistics
 PoissonMultinomial,yili-hong
 PoissonPCA,tjk23
 poissonreg,tidymodels
@@ -21851,6 +21865,7 @@ robusttseq,njgonzalezs
 robustvarComp,claudioagostinelli
 RobustVis,bioinfo20251
 robustX,r-forge
+robview,abuawwadmhmd-art
 robvis,mcguinlu
 Robyn,facebookexperimental
 ROC,bioc
@@ -22093,6 +22108,7 @@ rpql,fhui28
 rPraat,bbtomas
 rPref,patrickroocks
 RPregression,itsraghavpuri
+rprev,lrado1
 rprime,tjmahr
 rprimer,bioc
 rprintf,renkun-ken
@@ -22823,6 +22839,7 @@ sbmSDP,aaamini
 SBMTrees,zjg540066169
 SBN,flee598
 SBOAtools,burakdilber
+sbom,coatless-rpkg
 sboost,jadonwagstaff
 sbrl,hongyuy
 SBSDiff,cran
@@ -23558,6 +23575,7 @@ shapr,norskregnesentral
 shapviz,modeloriented
 shar,r-spatialecology
 shard,bbuchsbaum
+sharedimp,dsc-chiba-u
 SharedObject,bioc
 SHARK4R,sharksmhi
 SharkDemography,jonathansmart
@@ -23901,6 +23919,7 @@ SimJoint,whateverliu
 SimKid,andy00000000000
 simlandr,sciurus365
 SIMle,xcding1212
+simling,mcanzi
 SIMLR,bioc
 simmer,r-simmer
 simmer.bricks,r-simmer
@@ -24436,7 +24455,7 @@ soReta,orlandotomassini
 sorocs,wzhang17
 SorptionAnalysis,aurnovcy
 sortable,rstudio
-SortedEffects,shuowencs
+SortedEffects,sortedeffects
 sorvi,ropengov
 sos,sbgraves237
 sosta,bioc
@@ -25268,6 +25287,7 @@ StepBeta,sergiogarofalo
 STEPCAM,thijsjanzen
 stepcount,muschellij2
 stepdownfdp,uni-arya
+stepFMR,jacksonmitch
 stepgbm,jinli22
 StepGWR,cran
 stepjglm,lealvespe
@@ -25691,6 +25711,7 @@ survtype,bioc
 SUSENAS,mubarakfadhlul
 susieR,stephenslab
 susographql,michael-cw
+sustainas,weksi-budiaji
 SUSY,wtschacher
 suwo,ropensci
 sva,bioc
@@ -26079,6 +26100,7 @@ tdsc,cran
 TDSTNN,cran
 tdthap,jinghuazhao
 tea,cran
+TeachFreeSortR,galharret
 TeachHist,carstenlange
 TeachingDemos,glsnow
 TeachingSampling,psirusteam
@@ -26488,6 +26510,7 @@ tidysmd,r-causal
 tidySpatialExperiment,bioc
 tidyspec,marceelrf
 tidysq,biogenies
+tidystata,socimh
 tidystats,willemsleegers
 tidystopwords,computationalstylistics
 tidystringdist,colinfay
@@ -26739,6 +26762,7 @@ topicmodels,cran
 topicmodels.etm,bnosac
 topics,theharmonylab
 TopicScore,minzhew
+topicsovertime,sorrychoe
 TopicTestlet,cran
 TopKLists,r-forge
 TopKSignal,pievos101
@@ -26850,6 +26874,7 @@ trainsplit,eastnile
 traipse,australianantarcticdivision
 traits,ropensci
 traitstrap,plant-functional-trait-course
+traittree,bmaitner
 traj,tchouangue
 trajectories,edzer
 TrajectoryGeometry,bioc
@@ -27265,6 +27290,7 @@ twdtw,vwmaus
 tweeDEseq,bioc
 tweedie,peterkdunn
 tweedieDistr,stefanodamato
+Tweedieverse,bioc
 tweenr,thomasp85
 tweetcheck,wurli
 twenty48,rossellhayes
