@@ -722,6 +722,7 @@ anota,bioc
 anota2seq,bioc
 anotherSAS7bdat,fred-wu
 ANOVAIREVA,kartikeyabolar
+anovakit,elkronos
 anovakun,kosugitti
 anovapowersim,shaheedazaad
 ANOVAShiny,kartikeyabolar
@@ -1384,6 +1385,7 @@ Banksy,bioc
 bannerCommenter,billvenables
 banocc,bioc
 banR,joelgombin
+banrepstats,fersalme
 banter,swfsc
 banxicoR,eflores89
 baorista,ercrema
@@ -1952,6 +1954,7 @@ bigD,rstudio
 bigdatadist,cran
 BigDataPE,strategicprojects
 BigDataStatMeth,isglobal-exposomehub
+BIGDAWG,igdawg
 bigDM,spatialstatisticsupna
 bigergm,corneliusfritz
 bigGP,paciorek
@@ -2397,7 +2400,7 @@ bolt4jr,broccolito
 BoltzMM,andrewthomasjones
 boltzrosen,cran
 bondAnalyst,maheshpkumar
-BondValuation,cran
+BondValuation,wadimsky
 BoneDensityMapping,telfer
 BoneProfileR,marc-girondot
 bones,tenmeh
@@ -5363,6 +5366,7 @@ dawnn,george-hall-ucl
 daymetr,bluegreen-labs
 days2lessons,vladbazon
 daySupply,ab-sa
+dazdiff,pedrobtz
 db2pq,iangow
 dbacf,cran
 dbarts,vdorie
@@ -5854,6 +5858,7 @@ DiallelAnalysisR,myaseen208
 dialr,socialresearchcentre
 dialrjars,socialresearchcentre
 dials,tidymodels
+dialtone,gojiplus
 diaplt,osubera
 diario,strategicprojects
 diathor,limnolab
@@ -6096,6 +6101,7 @@ distrRmetrics,r-forge
 distrSim,r-forge
 distrTeach,r-forge
 distrTEst,r-forge
+DistrViz,airpino
 distspec,epiforecasts
 distTails,sergivilardell
 disttools,mamc-dci
@@ -7175,6 +7181,7 @@ ENMTools,danlwarren
 enpls,nanxstats
 EnrichDO,bioc
 EnrichedHeatmap,bioc
+enrichedrf,cran
 EnrichIntersect,ocbe-uio
 enrichit,guangchuangyu
 EnrichmentBrowser,bioc
@@ -7508,6 +7515,7 @@ eudysbiome,bioc
 eufmdis.adapt,iankopacka
 EUfootball,cran
 eulerr,jolars
+eulob,cran
 eunis.habitats,ramiromagno
 Eunomia,ohdsi
 eurlex,michalovadek
@@ -7845,7 +7853,7 @@ fairadapt,dplecko
 fairGATE,rhysholland
 fairGNN,rhysholland
 fairlieR,cathybu9
-FAIRmaterials,cwru-sdle
+FAIRmaterials,cran
 fairmetrics,jianhuig
 fairml,scutari
 fairmodels,modeloriented
@@ -7983,6 +7991,7 @@ FastRCS,kvak
 fastrda,zcebeci
 fastreeR,bioc
 fastreg,dp-next
+fastrel,courtiol
 fastrep,alissonrp
 fastrerandomize,cjerzak
 FastRet,spang-lab
@@ -8645,6 +8654,7 @@ ForestTools,andrew-plowright
 foresty,akishiroshita
 foretell,sriharitn
 forge,rstudio
+forgeX,cran
 forgts,luisdva
 ForIT,npuletti
 ForLion,lin-siting
@@ -8754,7 +8764,7 @@ FRASER,bioc
 FRB,valentint
 frbinom,leejeo25
 frbs,cran
-FRCC,cran
+FRCC,raulcruz-pixel
 FRCI,carloshtnf
 frechet,functionaldata
 fred,charlescoverdale
@@ -9253,7 +9263,7 @@ GenAI,lygitdata
 genalg,ballings
 GenAlgo,cran
 genArise,bioc
-genBaRcode,grafxzahl
+genBaRcode,cran
 GenBinomApps,lewitschnig
 GencoDymo2,monahton
 gencor,helgem
@@ -10188,6 +10198,7 @@ goat,ftwkoopmans
 goatea,bioc
 GOCompare,ccsosa
 godley,gamrot
+goedel,rds0001
 goeveg,fvlampe
 GOexpress,bioc
 GOfan,bioc
@@ -10353,6 +10364,8 @@ gquad,ohuajo
 GRAB,woodymiao
 grabsampling,mayooran1987
 GrabSVG,castleli
+graceDR,biostatdoc
+GradBoostR,nicjc
 gradeR,tbrown122387
 graDiEnt,bmgaldo
 gradLasso,ddefranza
@@ -11476,7 +11489,7 @@ ica,cran
 ical,petermeissner
 iCAMP,cran
 ICAOD,ehsan66
-icardaFIGSr,cran
+icardaFIGSr,icarda
 iCARE,bioc
 icarm,olawaleawe
 icarus,khaledlarbi
@@ -11883,6 +11896,7 @@ inferencer,oliverlds
 InferenceSMR,detal9
 inferference,bsaul
 inferMM,mijeong-kim
+infernet,stocnet
 inferr,rsquaredacademy
 inferRecom,bioc
 inferstat,vinodhpmd
@@ -11922,6 +11936,7 @@ ini,dvdscripter
 injectoR,lev-kuznetsov
 InjurySeverityScore,dajuntian
 injurytools,lzumeta
+InkAgro,bryanchavez03
 inkaR,ofurkancoban
 INLABMA,becarioprecario
 inlabru,inlabru-org
@@ -14574,6 +14589,7 @@ MetaNLP,imbi-heidelberg
 metANN,burakdilber
 metansue,jrad1
 metap,deweyme
+metapack,daeyounglim
 MetaPathNet,bioc
 metaphonebr,ipeadata-lab
 MetaPhOR,bioc
@@ -15426,6 +15442,7 @@ monobinShiny,andrija-djurovic
 monochromeR,cararthompson
 monocle,bioc
 monoClust,vinhtantran
+monocombo,bzhanguth
 monographaR,mreginato
 monolix2rx,nlmixr2
 monomvn,rbgramacy
@@ -15891,6 +15908,7 @@ multimedia,krisrs1128
 multimediate,samarafk
 multiMiR,bioc
 multimix,jmcurran
+multimod,optimal2050
 MultimodalExperiment,bioc
 MultiModalR,dijog
 multimode,jose-ameijeiras
@@ -17233,6 +17251,7 @@ opencage,ropensci
 OpEnCAMeO,abhiksarkariasri
 OpEnCAST,abhiksarkariasri
 opencesp,rchapelle
+openCHAID,cran
 opencis,hmeleiro
 OpenCL,s-u
 opencltools,knygren
@@ -17564,6 +17583,7 @@ OVtool,burgette
 owd,feakster
 owdbr,kimjoaoun
 OWEA,shuaih0303
+OWEAdesign,minyangstat-eng
 OwenQ,stla
 owidapi,econdataverse
 owidR,piersyork
@@ -17692,7 +17712,6 @@ palsr,bdesmarais
 pam,julienboehm
 PamBinaries,taikisan21
 PAmeasures,larryzza
-pamflow,pradeeshwarrj
 PAMhm,cran
 pamm,juliengamartin
 PAMmisc,taikisan21
@@ -18183,6 +18202,7 @@ persval,g-corbelli
 perturbR,kgates
 PeruAPIs,lightbluetitan
 perufaunads004,paulesantos
+peruflora,paulesantos
 peruflorads43,paulesantos
 perumammals,paulesantos
 peruocc,paulesantos
@@ -18645,7 +18665,6 @@ plug,strategicprojects
 plugdensity,r-forge
 plumber,rstudio
 plumber2,posit-dev
-plumberDeploy,meztez
 plumbertableau,rstudio
 plumbr,ggobi
 plume,arnaudgallou
@@ -19273,6 +19292,7 @@ ProMetaR,vinodhpmd
 PROMETHEE,fvidoli
 promethee123,miguellellis
 PrometheeTools,ifelipebj
+promis2eq5d,alepigna12
 PROMISE,bioc
 promises,rstudio
 promor,caranathunge
@@ -19639,6 +19659,7 @@ qcapower,ingorohlfing
 qcauchyreg,jsergioco
 qCBA,kliegr
 qcc,luca-scr
+qccps,cran
 qccrs,myaseen208
 QCEWAS,mostpj
 QCGWAS,mostpj
@@ -19989,7 +20010,7 @@ R453Plus1Toolbox,bioc
 r4ds.tutorials,ppbds
 R4GoodPersonalFinances,r4goodacademy
 r4googleads,banboo-data
-R4HCR,cran
+R4HCR,jason-l-oke
 r4lineups,cgtza2
 r4pde,emdelponte
 R4RNA,bioc
@@ -20589,6 +20610,7 @@ rCTOOL,francagiannini
 RCTRecruit,imalagaris
 RCTrep,duolajiang
 RCTS,eh-in-r
+rcupp,shajoezhu
 RCurl,aitap
 Rcurvep,moggces
 Rcwl,bioc
@@ -20890,6 +20912,7 @@ regcorr,lonze-nb
 regda,cran
 RegDDM,biorabbit
 regDIF,wbelzak
+regdisagg,cran
 RegEnRF,umbe1987
 RegEnrich,bioc
 regexSelect,yonicd
@@ -20945,7 +20968,7 @@ rehh.data,mgautierinra
 ReinforcementLearning,nproellochs
 ReIns,treynkens
 reinstallr,calligross
-reintervals,cran
+reintervals,percevalsondag
 relaimpo,ugroempi
 relatable,domjarkey
 relations,kurthornik
@@ -21182,7 +21205,7 @@ rexer,josesamos
 REXoplanets,jkolomanski
 rexpokit,nmatzke
 rexposome,bioc
-rextendr,extendr
+rextendr,kbvernon
 rextor,iscience-kn
 Rfacebook,pablobarbera
 rfacebookstat,selesnow
@@ -21236,6 +21259,7 @@ rfPred,bioc
 Rfractran,cran
 rfriend,delde001
 rFSA,joshuawlambert
+Rfssa,haghbinh
 Rfuzzycoco,lonza-rnd-data-science
 Rfuzzydid,kmfrick
 rfVarImpOOB,markusloecher
@@ -23107,7 +23131,7 @@ scry,bioc
 scrypt,bobjansen
 scs,florianschwendinger
 scShapes,bioc
-scShardSplitRef,irinavkuznetsova
+scShardSplitRef,aagi-aus
 scSimEval,bioc
 scSpatialSIM,fridleylab
 scStability,gnotic
@@ -23159,6 +23183,7 @@ sdmpredictors,lifewatch
 sdmTMB,sdmtmb
 SDMtune,consbiol-unibern
 sdmvspecies,howl-anderson
+sdmxlite,marty-cole-dev
 SDPDmod,rozetasimonovska
 sdPrior,k-nadja
 sdprisk,baumgrt
@@ -25968,6 +25993,7 @@ tailplots,bernhardklar
 TailRank,r-forge
 tailTransform,rosenbap
 taipan,srkobakian
+TALBAS,cran
 talib,serkor1
 talkr,mdingemanse
 tall,massimoaria
@@ -28200,6 +28226,7 @@ wec,rensenieuwenhuis
 weed,rammkripa
 wefnexus,lalitrolaniya
 WEGE,harithmorgadinho
+WeGrowHealthR,nhanhocu
 wehoop,sportsdataverse
 WeibullFit,thiagomini
 WeibullModiAMR,drajaykumarmr1008
