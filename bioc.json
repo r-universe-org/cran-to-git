@@ -4517,7 +4517,7 @@
   {
     "package": "evaluomeR",
     "maintainer": "José Antonio Bernabé-Díaz <joseantonio.bernabe1@um.es>",
-    "url": "https://github.com/neobernad/evaluomer",
+    "url": "https://github.com/tecnomod-um/evaluomer",
     "registry": "bioc"
   },
   {
@@ -8376,6 +8376,12 @@
     "package": "MicrobiomeProfiler",
     "maintainer": "Guangchuang Yu <guangchuangyu@gmail.com>",
     "url": "https://github.com/yulab-smu/microbiomeprofiler",
+    "registry": "bioc"
+  },
+  {
+    "package": "MicroBioMeta",
+    "maintainer": "Stephanie Hereira Pacheco <shereirap@gmail.com>",
+    "url": "https://github.com/steph0522/microbiometa",
     "registry": "bioc"
   },
   {

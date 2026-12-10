@@ -2305,6 +2305,7 @@ BlockwiseRankTest,cran
 blocs,coletl
 blogdown,rstudio
 BloodGen3Module,bioc
+bloomr,prigasg
 BLOQ,vahidnassiri
 blorr,rsquaredacademy
 blosc,pepijn-devries
@@ -7515,7 +7516,7 @@ eudysbiome,bioc
 eufmdis.adapt,iankopacka
 EUfootball,cran
 eulerr,jolars
-eulob,cran
+eulob,aritzuma
 eunis.habitats,ramiromagno
 Eunomia,ohdsi
 eurlex,michalovadek
@@ -8654,7 +8655,7 @@ ForestTools,andrew-plowright
 foresty,akishiroshita
 foretell,sriharitn
 forge,rstudio
-forgeX,cran
+forgeX,amar-at-iitm
 forgts,luisdva
 ForIT,npuletti
 ForLion,lin-siting
@@ -9263,7 +9264,7 @@ GenAI,lygitdata
 genalg,ballings
 GenAlgo,cran
 genArise,bioc
-genBaRcode,cran
+genBaRcode,grafxzahl
 GenBinomApps,lewitschnig
 GencoDymo2,monahton
 gencor,helgem
@@ -14815,6 +14816,7 @@ microbiomeMQC,cran
 MicrobiomeProfiler,bioc
 MicrobiomeStat,cran
 MicrobiomeSurv,n-t-huyen
+MicroBioMeta,bioc
 MicrobiotaProcess,bioc
 MicrobTiSDA,lishijiagg
 microCRAN,stefanedwards
@@ -16332,7 +16334,6 @@ neonPlantEcology,admahood
 neonSoilFlux,jmzobitz
 neonstore,cboettig
 neonUtilities,neonscience
-neotoma,ropensci
 neotoma2,neotomadb
 nephro,cran
 NEpiC,cran
@@ -17251,7 +17252,7 @@ opencage,ropensci
 OpEnCAMeO,abhiksarkariasri
 OpEnCAST,abhiksarkariasri
 opencesp,rchapelle
-openCHAID,cran
+openCHAID,ttaskin
 opencis,hmeleiro
 OpenCL,s-u
 opencltools,knygren
@@ -20910,9 +20911,8 @@ RegCombin,cran
 regcore,rpetterle
 regcorr,lonze-nb
 regda,cran
-RegDDM,biorabbit
 regDIF,wbelzak
-regdisagg,cran
+regdisagg,imfadli10-cpu
 RegEnRF,umbe1987
 RegEnrich,bioc
 regexSelect,yonicd
