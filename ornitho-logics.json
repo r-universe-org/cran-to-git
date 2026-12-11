@@ -1,5 +1,10 @@
 [
   {
+    "package": "clusterTrack",
+    "maintainer": "Mihai Valcu <mvalcu@gwdg.de>",
+    "url": "https://github.com/ornitho-logics/clustertrack"
+  },
+  {
     "package": "rangeMapper",
     "maintainer": "Mihai Valcu <valcu@orn.mpg.de>",
     "url": "https://github.com/ornitho-logics/rangemapper"
