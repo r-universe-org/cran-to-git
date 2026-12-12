@@ -7491,6 +7491,12 @@
     "registry": "bioc"
   },
   {
+    "package": "looOmics",
+    "maintainer": "Tanay Belapurkar <btanay041@gmail.com>",
+    "url": "https://github.com/btanay041/looomics",
+    "registry": "bioc"
+  },
+  {
     "package": "loopQTL",
     "maintainer": "Rhie Lab at the University of Southern California <rhielab@gmail.com>",
     "url": "https://github.com/rhielab/loopqtl",
@@ -12400,6 +12406,12 @@
     "registry": "bioc"
   },
   {
+    "package": "scGenePanel",
+    "maintainer": "Jean-Philippe Cartailler <jp.cartailler@vanderbilt.edu>",
+    "url": "https://github.com/vandydata/scgenepanel",
+    "registry": "bioc"
+  },
+  {
     "package": "scGPS",
     "maintainer": "Quan Nguyen <quan.nguyen@uq.edu.au>",
     "url": "https://github.com/imb-computational-genomics-lab/scgps",
@@ -14587,6 +14599,12 @@
     "package": "TrIdent",
     "maintainer": "Jessie Maier <jlmaier@ncsu.edu>",
     "url": "https://github.com/jlmaier12/trident",
+    "registry": "bioc"
+  },
+  {
+    "package": "TriGer",
+    "maintainer": "Huang Lin <huanglinfrederick@gmail.com>",
+    "url": "https://github.com/matrix-research-lab/triger",
     "registry": "bioc"
   },
   {

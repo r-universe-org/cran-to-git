@@ -212,6 +212,7 @@ addinsOutline,calote
 additive,hsbadr
 additivityTests,simecek
 AddiVortes,johnpaulgosling
+addr,geomarker-io
 addreg,mdonoghoe
 ADDT,yili-hong
 adductomicsR,bioc
@@ -309,6 +310,7 @@ AEDForecasting,apunatto
 aedl,keisuke-hanada
 aedseo,ssi-dk
 AEenrich,umich-biostatistics
+aeflab,cran
 aelab,zhao-jun-yong
 aemo,charlescoverdale
 AEP,mahditeimouri
@@ -821,6 +823,7 @@ Apoderoides,sa-to-shi-a-o-ki
 apollo,stephanehess
 apor,cran
 appac,ruedigerforster
+appauth,selesnow
 appeears,bluegreen-labs
 APPEstimation,eisuke-inoue
 appkitr,cran
@@ -1026,6 +1029,7 @@ askgpt,jbgruber
 askpass,r-lib
 asleep,jhuwit
 aslib,coseal
+ASLncR,ukpradhan
 asm,nineisprime
 ASMap,drj001
 ASMbook,kenkellner
@@ -2231,6 +2235,7 @@ bkmrhat,alexpkeil1
 BKMutate,bkpraveenars-del
 BKP,jiangyan-zhao
 BKPC,domijan
+BKPTR,cran
 BKQualit,bkpraveenars-del
 BKT,cran
 BKTR,julien-hec
@@ -2760,6 +2765,7 @@ bysykkel,imangr
 bytescircle,circulosmeos
 bzinb,hunyong
 c060,fbertran
+c14,joeroe
 c14bazAAR,ropensci
 C19dNUTS,thomaswielandgeo
 c212,rcarragh
@@ -2787,6 +2793,7 @@ CaDrA,bioc
 CAEN,bioc
 caesar,jacobkap
 CAESAR.Suite,xiaozhangryy
+CAfA,cran
 cafast,chrispbsmolen
 CAFE,bioc
 caffsim,asancpt
@@ -3393,6 +3400,7 @@ ChauBoxplot,tiejuntong
 chcd,danprisk
 cheapr,nicchr
 cheatsheet,bradlindblad
+chebpol,m-muecke
 checkarg,ivwalle
 checkCLI,luizesser
 CheckDigit,fascinatingfingers
@@ -3742,6 +3750,7 @@ clinify,atorus-research
 clinmon,lilleoel
 clinPK,insightrx
 clinpubr,yotasama
+clinRval,shekharchalwadigrepo-hub
 ClinSigMeasures,mikemalekahmadi
 clinspacy,kdpsingh
 clintools,lilleoel
@@ -3943,6 +3952,7 @@ CNID,chuxinyuan
 CNLTreg,cran
 CNLTtsa,cran
 cnmap,panfengzhang
+cnmarket,yangjieyu1130
 CNORdt,bioc
 CNORfeeder,bioc
 CNORfuzzy,bioc
@@ -4060,6 +4070,7 @@ CohortConstructor,ohdsi
 CohortContrast,healthinformaticsut
 CohortCosts,iomedhealth
 CohortGenerator,ohdsi
+CohortHonestDiD,lzy318
 CohortIncidence,ohdsi
 CohortMethod,ohdsi
 CohortPlat,el-meyer
@@ -4824,6 +4835,7 @@ crmn,hredestig
 crmPack,openpharma
 crmReg,sebastiaanhoppner
 crochet,agrueneberg
+croissant,rtemis-org
 cromwellDashboard,zhanxw
 Cronbach,cran
 crone,cran
@@ -5238,7 +5250,7 @@ data.table.threads,anirban166
 data.tree,gluc
 data.validator,appsilon
 data360r,pechiyappan
-data4health,daniela-l
+data4health,carlesmila
 dataaimsr,ropensci
 DataAudit,vinodhpmd
 DatabaseConnector,ohdsi
@@ -5388,6 +5400,7 @@ dbSequence,bioc
 dbSpatial,dbverse-org
 dbstats,cran
 DBTC,rgyoung6
+dbVisuals,ed2uiz
 dbw,hirotokatsumata
 dbWebForms,tconwell
 dbx,ankane
@@ -5964,6 +5977,7 @@ directAgeStd,joeblackford
 DirectedClustering,gianpaoloclemente
 DirectEffects,mattblackwell
 Directional,cran
+Directionalkernel,cran
 directlabels,tdhock
 directPA,pyanglab
 DirectStandardisation,christianak
@@ -6354,8 +6368,10 @@ drc,doseresponse
 drcarlate,cran
 DRclass,peterreichert
 drclust,cran
+drcmd,keithbarnatchez
 drcSeedGerm,onofriandreapg
 drcte,onofriandreapg
+drcTMB,cran
 DrData,mohsenmehdinia
 DRDID,pedrohcgs
 DrDimont,kathbaum
@@ -7447,6 +7463,7 @@ estats,cran
 estbanr,strategicprojects
 EstCRM,czopluoglu
 EstemPMM,szabolotnii
+esteva,averrik
 EstHTSeed,hardikghosh911
 estimability,rvlenth
 EstimateBreed,willyanjnr
@@ -7483,6 +7500,7 @@ ETRep,mohsentaherishalmani
 etrm,sleire
 etrunct,stephens999
 etsi,laylaparast
+etvar,kubocery
 etwfe,grantmcdermott
 euaiact,rds0001
 EuclideanSD,cran
@@ -7595,6 +7613,7 @@ exactGMH,trizahra10019-spec
 exactLTRE,chrissy3815
 ExactMed,caubm
 ExactMultinom,resinj
+exactr,chrchang
 exactRankTests,thothorn
 ExactVaRTest,yujianchen219
 exametrika,kosugitti
@@ -7789,7 +7808,7 @@ FactChar,sukantaiasri
 factDesign,bioc
 FactEff,doer0
 factiv,mattblackwell
-FACTMLE,cran
+FACTMLE,koulikberkeley
 FactoClass,cepardot
 factoextra,kassambara
 FactoInvestigate,husson
@@ -8529,6 +8548,7 @@ fmpcloudr,altanalytics
 FMradio,cfwp
 fmri,cran
 fmriAR,bbuchsbaum
+fmridesign,bbuchsbaum
 fmrihrf,bbuchsbaum
 fmriqa,martin3141
 fMRIscrub,mandymejia
@@ -8632,6 +8652,7 @@ forgts,luisdva
 ForIT,npuletti
 ForLion,lin-siting
 form.model,ultreia-io
+form.references,ultreia-io
 formatBibtex,wenjie2wang
 formatdown,graphdr
 formatR,yihui
@@ -9024,6 +9045,7 @@ GammaFrailtySPC,shikhartyagi
 gammaFuncModel,patrickmorgenstern
 GammaGammaCov,kaloklee
 Gammareg,cran
+gamME,mwhattab
 gammi,cran
 gammSlice,mattwand
 gamRR,marsdu1989
@@ -9114,6 +9136,7 @@ gcapc,bioc
 gCat,cran
 gcatest,bioc
 gcbd,eddelbuettel
+gcbiplot,cran
 GCCfactor,rl1081
 GCD,oblarquez
 gcdnet,archer-yang-lab
@@ -9295,7 +9318,7 @@ geneRxCluster,bioc
 GeneScape,qigao1
 GeneScoreR,arissyntakas
 GeneSelectMMD,bioc
-geneset,ganglilab
+geneset,reedliu
 GENESIS,bioc
 GenEst,ddalthorp
 GeneStructureTools,bioc
@@ -9978,6 +10001,7 @@ glassdoor,muschellij2
 glasso,cran
 glassoFast,jclavel
 glasstabs,prigasg
+glazelite,ninohardt
 glba,ingmarvisser
 GLBFP,aureliennicosiaulaval
 glca,kim0sun
@@ -10768,6 +10792,7 @@ harmonicmeanp,cran
 harmonizer,cran
 HarmonizR,bioc
 harmony,immunogenomics
+harmonydata,harmonydata
 harness,pcbrom
 HARplus,bodysbobb
 HARr,mivanic
@@ -10797,7 +10822,7 @@ hazer,bbcrown
 hbal,xuyiqing
 hbamr,jbolstad
 hBayesDM,ccs-lab
-hbbr,drsmukherjee
+hbbr,cran
 hbim,michaelfay-niaid
 hbmem,prattems
 hbsae,hjboonstra
@@ -11065,6 +11090,7 @@ highs,roigrp
 highthroughputassays,bioc
 hightR,yongwoo-eg-kim
 highTtest,sth1402
+highway,louisaslett
 higrad,captainyc
 HilbertCurve,bioc
 hilbertSimilarity,yannabraham
@@ -11740,6 +11766,7 @@ immunoClust,bioc
 immunogenetr,k96nb01
 immunogenViewer,bioc
 immunotation,bioc
+immunread,immunomind
 Immutables,oneilsh
 Imneuron,imiqbal
 ImNN,imiqbal
@@ -11796,6 +11823,7 @@ imv,ben-domingue
 ImVol,imiqbal
 IMW,svilsen
 inaparc,cran
+INARGPcens,cran
 inatpick,andresarb
 inbreedR,mastoffel
 inca,drwolf85
@@ -12317,6 +12345,7 @@ ivaBSS,cran
 IVAS,bioc
 ivcheck,charlescoverdale
 IVCor,scottpanhan
+ivcrtest,ainura-tur
 ivd,consistentlybetter
 ivdesc,sumtxt
 ivDiag,apoorvalal
@@ -12770,7 +12799,7 @@ KOLaide,zpneal
 kollaR,drjohanlk
 koma,timothymerlin
 komaletter,rnuske
-komparedf,cran
+komparedf,kevinw26
 konfound,konfound-project
 KONPsurv,matan-schles
 koopman.dmd,jimeharrisjr
@@ -12828,6 +12857,7 @@ ktsolve,cran
 ktweedie,ly129
 kuenm2,marlonecobos
 kuiper.2samp,cran
+kultarr,janithwanni
 kumquat,janithwanni
 Kurt,cran
 kutils,pauljohn32
@@ -12913,6 +12943,7 @@ LambertW,gmgeorg
 lame,netify-dev
 laminr,laminlabs
 lamle,cran
+LaMPDGP,jennychang32
 lamW,aadler
 lancor,bernhardklar
 land4health,harmonize-tools
@@ -12950,6 +12981,7 @@ lareshiny,laresbernardo
 LARF,weihuaan
 largecardinals,rds0001
 Largevars,eszter-kiss
+laridae,hypertidy
 LARisk,jhlee-projects
 lars,trevorhastie
 lasars,jessgrim
@@ -12973,7 +13005,6 @@ latentnet,statnet
 latents,mohsaqr
 latentState,martin2002-ux
 later,r-lib
-later2,pachadotdev
 Laterality,antonyborel
 LATERmodel,unimelbmdap
 latex2exp,stefano-meschiari
@@ -13339,6 +13370,7 @@ LipidMS,maialba3
 lipidomeR,cran
 LipidomicsR,mingshi1
 lipidr,bioc
+LipidRT,cran
 LipidTrend,bioc
 LipinskiFilters,ocheab
 liqueueR,datawookie
@@ -13584,6 +13616,7 @@ loon.data,great-northern-diver
 loon.ggplot,great-northern-diver
 loon.shiny,z267xu
 loon.tourr,z267xu
+looOmics,bioc
 LoopAnalyst,alexisdinno
 LoopDetectR,kathbaum
 loopevd,julianog
@@ -13608,6 +13641,7 @@ lowmemtkmeans,andrewthomasjones
 lowpassFilter,florianpein
 LowRankQP,johnormerod
 lpacf,adunaic
+LPAKSVR,pankajdas7
 lpanda,localpolitics
 LPBkg,salgeri
 lpc,danielawitten
@@ -15042,6 +15076,7 @@ mixSSG,mahditeimouri
 MixStable,cran
 mixtime,mitchelloharawild
 mixtools,dsy109
+mixtopsis,cagataycebeci
 mixtox,ichxw
 mixtree,cygei
 mixtur,jimgrange
@@ -16394,6 +16429,7 @@ neurobase,muschellij2
 neuroblastoma,tdhock
 NeuroDataSets,lightbluetitan
 NeuroDecodeR,emeyers
+neurogam,lnalborczyk
 neurohcp,muschellij2
 neuroim,bbuchsbaum
 neuroim2,bbuchsbaum
@@ -16437,6 +16473,7 @@ nFactors,raicheg
 nfcore.utils,nf-core
 nfer,cran
 nfl4th,nflverse
+nfldoinkeR,ke1v3y
 nflfastR,nflverse
 nflplotR,nflverse
 nflreadr,nflverse
@@ -16785,6 +16822,7 @@ NPHMC,rxpharmstat
 nphPower,hcheng99
 nphRCT,dominicmagirr
 npi,ropensci
+npistat,mtloots
 NPIstats,tmaturi
 npiv,cran
 nplplot,danieleweeks
@@ -18615,6 +18653,7 @@ plyxp,bioc
 pm3,dege857
 PMA,bnaras
 pmartR,pmartr
+pmbfa,jacobmoore55
 pmc,cboettig
 pmcalibration,stephenrho
 pmclust,snoweye
@@ -20257,6 +20296,7 @@ rBahadur,border-lab
 RBaM,bam-tools
 RBaseX,benengbers
 rBayesianOptimization,yanyachen
+RBBayes,lapo-santi
 rbbnp,xinyu-daidai
 RBBR,compbioipm
 rbc,jonjamesjr
@@ -21648,6 +21688,7 @@ RMVL,volodya31415
 rMVP,xiaolei-lab
 rmweather,skgrange
 RMX,rwa-thebook
+Rmxdat,federico-cm
 RMySQL,r-dbi
 rmzqc,ms-quality-hub
 RmzTabM,bioc
@@ -22365,6 +22406,7 @@ rtiktoken,davzim
 Rtinycc,sounkou-bioinfo
 rtip,angelberihuete
 rtist,tomasokal
+rtists,tractoverse
 rtk,cran
 RTL,risktoollib
 RTLknitr,foadesmaeili5
@@ -22449,6 +22491,7 @@ ruODK,ropensci
 rupturesRcpp,edelweiss611428
 rurality,cwimpy
 rurl,bart-turczynski
+rusckersso,cran
 rush,mlr-org
 rusk,thinkr-open
 rust,paulnorthrop
@@ -22658,6 +22701,7 @@ SampleSelectR,rtiinternational
 samplesize,shearer
 SampleSize4ClinicalTrials,qihongchao
 samplesize4surveys,psirusteam
+SampleSizeCalc,portos-wang
 SampleSizeCalculator,nobinstat
 samplesizeCMH,pegeler
 SampleSizeDiagnostics,mkhospital
@@ -22900,6 +22944,7 @@ scFeatures,bioc
 scFlex,mohamednhassan
 SCFMonitor,azuleneg
 scGate,carmonalab
+scGenePanel,bioc
 SCGLR,scnext
 scGOclust,papatheodorou-group
 scGPS,bioc
@@ -23015,6 +23060,7 @@ scplot,jazznbass
 scpoisson,yuepan027
 scProkaR,bioc
 scpropreg,cran
+SCPRT,cran
 SCpubr,enblacar
 scqe,kirstenlandsiedel
 scQTLtools,bioc
@@ -23247,6 +23293,7 @@ SemanticDistance,reilly-conceptscognitionlab
 semanticfa,devon7y
 semaphore,cmmr
 semboottools,yangzhen1999
+semCTA,cran
 SEMdeep,barbaratarantino
 SemDist,bioc
 semdrw,kartikeyabolar
@@ -23264,6 +23311,7 @@ SemiCompRisks,kleest0
 semicontMANOVA,cran
 SEMID,lucaweihs
 semidist,wzhong41
+SeMiLLa,jventural
 SemiMarkov,cran
 seminr,sem-in-r
 seminrExtras,sem-in-r
@@ -24078,6 +24126,7 @@ slanter,tanaylab
 slap,tadascience
 slash,feddelegrand7
 slasso,fabiocentofanti
+slate,sinnweja
 slca,kim0sun
 SLCARE,qyxxx
 slcm,tmsalab
@@ -24581,6 +24630,7 @@ SpatialKDE,jancaha
 spatialkit,elkronos
 spatialLagGLM,bioc
 SpatialML,cran
+spatialmllab,cran
 SpatialNP,cran
 SpatialOmicsOverlay,bioc
 SpatialPack,faosorios
@@ -24954,6 +25004,7 @@ srnadiff,bioc
 sRNAGenetic,w123yu
 srpi,santosharathod
 srppp,agroscope-ch
+sRQA,subspacer
 srr,ropensci
 SRS,lukasbeule
 srsbench,chrislongros
@@ -25809,6 +25860,7 @@ syntaxr,alixlahuec
 syntenet,bioc
 syntenyPlotteR,farre-lab
 Synth,j-hai
+synthcheck,okanbulut
 synthesis,hydroclimatex
 synthesisr,mjwestgate
 synthesizer,markvanderloo
@@ -26400,6 +26452,7 @@ tidyheatmaps,jbengler
 tidyhte,ddimmery
 tidyhydat,ropensci
 tidyILD,alitovchenko
+tidyindex,huizezhang-sherry
 tidyjson,colearendt
 tidyklips,cheongchoi
 tidylaslog,omodolor
@@ -26540,6 +26593,7 @@ timsac,cran
 timss8reg,cran
 TIN,bioc
 tind,dever-pl
+tines,huizezhang-sherry
 Tinflex,jleydold
 tinkr,ropensci
 tinsel,nteetor
@@ -26977,6 +27031,7 @@ tricycle,bioc
 TrIdent,bioc
 TriDimRegression,alexander-pastukhov
 triebeard,ironholds
+TriGer,bioc
 triggerstrategy,cran
 tRigon,cran
 trigpoints,philmikejones
@@ -27372,6 +27427,7 @@ uncmbb,joongsup
 uncorbets,reckziegel
 UNCOVER,samuelemerson
 uncoverappLib,bioc
+uncovr,gaborcsardi
 underdisp,bagozzib
 undidR,ebjamieson97
 UNDO,bioc
@@ -27476,6 +27532,7 @@ uptasticsearch,jameslamb
 uptimeRobot,theclue
 uqsa,icpm-kth
 ura,bengoehring
+urbanmorph,cran
 urbin,arne-henningsen
 urbstatdata,mariocools
 urca,bpfaff

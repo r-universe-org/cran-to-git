@@ -1,5 +1,10 @@
 [
   {
+    "package": "croissant",
+    "maintainer": "E.D. Gennatas <gennatas@gmail.com>",
+    "url": "https://github.com/rtemis-org/croissant"
+  },
+  {
     "package": "rtemis",
     "maintainer": "E.D. Gennatas <gennatas@gmail.com>",
     "url": "https://github.com/rtemis-org/rtemis"

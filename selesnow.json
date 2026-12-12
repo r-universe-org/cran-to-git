@@ -1,5 +1,10 @@
 [
   {
+    "package": "appauth",
+    "maintainer": "Alexey Seleznev <selesnow@gmail.com>",
+    "url": "https://github.com/selesnow/appauth"
+  },
+  {
     "package": "getProxy",
     "maintainer": "Alexey Seleznev <selesnow@gmail.com>",
     "url": "https://github.com/selesnow/getproxy"
