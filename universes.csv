@@ -310,7 +310,7 @@ AEDForecasting,apunatto
 aedl,keisuke-hanada
 aedseo,ssi-dk
 AEenrich,umich-biostatistics
-aeflab,cran
+aeflab,yusufeminoglu
 aelab,zhao-jun-yong
 aemo,charlescoverdale
 AEP,mahditeimouri
@@ -2235,7 +2235,7 @@ bkmrhat,alexpkeil1
 BKMutate,bkpraveenars-del
 BKP,jiangyan-zhao
 BKPC,domijan
-BKPTR,cran
+BKPTR,douniabourzik
 BKQualit,bkpraveenars-del
 BKT,cran
 BKTR,julien-hec
@@ -5802,6 +5802,7 @@ dfeR,dfe-analytical-services
 dfexpand,jlpainter
 dfidx,ycroissant
 DFIT,herulor
+dflimit,s-broda
 dfmirroR,jacobpstein
 dfms,ropensci
 dfmta,jhjourdan
@@ -6371,7 +6372,7 @@ drclust,cran
 drcmd,keithbarnatchez
 drcSeedGerm,onofriandreapg
 drcte,onofriandreapg
-drcTMB,cran
+drcTMB,daniel-gerhard
 DrData,mohsenmehdinia
 DRDID,pedrohcgs
 DrDimont,kathbaum
@@ -7854,6 +7855,7 @@ fairml,scutari
 fairmodels,modeloriented
 fairness,kozodoi
 fairsubset,cran
+faissR,tkcaccia
 fake,barbarabodinier
 FakeDataR,zobaer09
 fakemake,fvafrcu
@@ -8012,6 +8014,7 @@ fastWavelets,johnswyou
 fastymd,timtaylor
 fat2Lpoly,cran
 FateID,dgrun
+fathom,alcocer-jj
 FatTailsR,cran
 FaultTree,jto888
 faunabr,wevertonbio
@@ -8200,6 +8203,7 @@ FGRepo,cran
 fgsea,bioc
 fgui,cran
 FHDI,cran
+fhir.resourcer,obiba
 fhircrackr,polar-fhir
 fHMM,loelschlaeger
 FHtest,ramonoller
@@ -9136,7 +9140,7 @@ gcapc,bioc
 gCat,cran
 gcatest,bioc
 gcbd,eddelbuettel
-gcbiplot,cran
+gcbiplot,cfreirec
 GCCfactor,rl1081
 GCD,oblarquez
 gcdnet,archer-yang-lab
@@ -10822,7 +10826,7 @@ hazer,bbcrown
 hbal,xuyiqing
 hbamr,jbolstad
 hBayesDM,ccs-lab
-hbbr,cran
+hbbr,drsmukherjee
 hbim,michaelfay-niaid
 hbmem,prattems
 hbsae,hjboonstra
@@ -19139,6 +19143,7 @@ primerTree,mvesuviusc
 primes,ironholds
 primirTSS,bioc
 PrInCE,bioc
+PRINCIPLED,cran
 princurve,rcannood
 PrInDT,cran
 prinsurf,raeesaganey91
@@ -19885,6 +19890,7 @@ QuickJSR,andrjohns
 quickmatch,fsavje
 quickNmix,mrparker909
 quickOutlier,daniellop1
+quickped,magnusdv
 quickPlot,predictiveecology
 quickpsy,danilinares
 quickPWCR,billbillbilly
@@ -23060,7 +23066,7 @@ scplot,jazznbass
 scpoisson,yuepan027
 scProkaR,bioc
 scpropreg,cran
-SCPRT,cran
+SCPRT,hlianggithub
 SCpubr,enblacar
 scqe,kirstenlandsiedel
 scQTLtools,bioc
@@ -23293,7 +23299,7 @@ SemanticDistance,reilly-conceptscognitionlab
 semanticfa,devon7y
 semaphore,cmmr
 semboottools,yangzhen1999
-semCTA,cran
+semCTA,harriwang
 SEMdeep,barbaratarantino
 SemDist,bioc
 semdrw,kartikeyabolar
@@ -24630,7 +24636,7 @@ SpatialKDE,jancaha
 spatialkit,elkronos
 spatialLagGLM,bioc
 SpatialML,cran
-spatialmllab,cran
+spatialmllab,yusufeminoglu
 SpatialNP,cran
 SpatialOmicsOverlay,bioc
 SpatialPack,faosorios
@@ -25304,7 +25310,7 @@ steprf,jinli22
 stepSplitReg,anthonychristidis
 stepssurvey,drpakhare
 stepwedgepower,amandalinli
-StepwiseTest,kendrov
+StepwiseTest,vincent-kendro
 StereoMorph,aaronolsen
 stevedata,svmiller
 stevedore,richfitz
@@ -25718,6 +25724,7 @@ svaNUMT,bioc
 svaRetro,bioc
 svars,alexanderlange53
 SVARtca,muhammedalkhalaf
+svcGEV,imfadli10-cpu
 svd,asl
 svDialogs,sciviews
 svDialogstcltk,sciviews
@@ -27532,7 +27539,7 @@ uptasticsearch,jameslamb
 uptimeRobot,theclue
 uqsa,icpm-kth
 ura,bengoehring
-urbanmorph,cran
+urbanmorph,yusufeminoglu
 urbin,arne-henningsen
 urbstatdata,mariocools
 urca,bpfaff

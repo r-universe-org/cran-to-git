@@ -1,5 +1,10 @@
 [
   {
+    "package": "fhir.resourcer",
+    "maintainer": "Yannick Marcon <yannick.marcon@obiba.org>",
+    "url": "https://github.com/obiba/fhir.resourcer"
+  },
+  {
     "package": "micar",
     "maintainer": "Yannick Marcon <yannick.marcon@obiba.org>",
     "url": "https://github.com/obiba/micar"
