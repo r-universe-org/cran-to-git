@@ -106,6 +106,12 @@
     "url": "https://github.com/strategicprojects/pdfsigner"
   },
   {
+    "package": "peabiru",
+    "maintainer": "André Leite <leite@castlab.org>",
+    "url": "https://github.com/strategicprojects/peabiru-routing",
+    "subdir": "r"
+  },
+  {
     "package": "pikchr",
     "maintainer": "André Leite <leite@castlab.org>",
     "url": "https://github.com/strategicprojects/pikchr"

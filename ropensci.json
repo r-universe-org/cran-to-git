@@ -156,7 +156,7 @@
   },
   {
     "package": "ckanr",
-    "maintainer": "Francisco Alves <fjunior.alves.oliveira@gmail.com>",
+    "maintainer": "Florian Mayer <Florian.Wendelin.Mayer@gmail.com>",
     "url": "https://github.com/ropensci/ckanr"
   },
   {
@@ -1013,6 +1013,11 @@
     "package": "skimr",
     "maintainer": "Elin Waring <elin.waring@gmail.com>",
     "url": "https://github.com/ropensci/skimr"
+  },
+  {
+    "package": "skynet",
+    "maintainer": "Filipe Teixeira <Filipeamteixeira@gmail.com>",
+    "url": "https://github.com/ropensci/skynet"
   },
   {
     "package": "slopes",
