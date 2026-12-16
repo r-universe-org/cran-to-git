@@ -1309,12 +1309,6 @@
     "registry": "bioc"
   },
   {
-    "package": "BiocParallel",
-    "maintainer": "Jiefei Wang <jiefei0804@gmail.com>",
-    "url": "https://github.com/bioconductor/biocparallel",
-    "registry": "bioc"
-  },
-  {
     "package": "BiocPkgDash",
     "maintainer": "Marcel Ramos <marcel.ramos@sph.cuny.edu>",
     "url": "https://github.com/bioconductor/biocpkgdash",

@@ -709,6 +709,7 @@ annotationTools,bioc
 annotator,valcu
 annotatr,bioc
 annsearchR,bixverse
+AnnuityRIR,fabriziomaturo
 anocva,macielcalebe
 ANOFA,dcousin3
 anoint,rvaradhan
@@ -1067,7 +1068,7 @@ AssocBin,cran
 AssociationExplorer2,antoinesoetewey
 assocInd,cran
 assorthead,bioc
-assortnet,cran
+assortnet,damienfarine
 AssumpSure,ahmedbargheet
 AST,alighanbari26
 ast2ast,konrad1991
@@ -2083,7 +2084,7 @@ BiocNeighbors,bioc
 biocohort,samuelbharti
 biocompute,sbg
 BioCor,bioc
-BiocParallel,bioc
+BiocParallel,bioconductor
 BiocPkgDash,bioc
 BiocPkgTools,bioc
 BioCro,biocro
@@ -2372,6 +2373,7 @@ bnviewer,robson-fernandes
 boa,brian-j-smith
 BoardGames,halipahaha
 BOBaFIT,bioc
+bocel,igornovaeslins
 bodenmiller,yannabraham
 bodsr,dipad-fran-bryden
 bodycomp,gleidsonuern
@@ -8058,7 +8060,7 @@ fcirt,naidantu
 fcl,shrektan
 fclust,cran
 fcm,liadd
-fcmfd,cran
+fcmfd,mushillin
 FCO,thomasniemand
 fCopulae,waternumbers
 fcp,xiaoran831213
@@ -8591,7 +8593,7 @@ fontBitstreamVera,lionel-
 fontcm,fbertran
 fontLiberation,lionel-
 fontquiver,lionel-
-foodcalsearches,cran
+foodcalsearches,strawbellyapp-bit
 foodquotient,cran
 foodwebr,lewinfox
 foodwebWrapper,barryzee
@@ -8920,6 +8922,7 @@ funpca,lfrm
 funprog,py-b
 funr,sahilseth
 funrar,rekyt
+funRecover,cran
 funreg,dziakj1
 funresMech,segon03
 funspace,carlosp-carmona
@@ -10109,7 +10112,7 @@ glossa,imares-group
 glossary,debruine
 glossr,montesmariana
 glow,traversc
-glp1searches,cran
+glp1searches,strawbellyapp-bit
 glpsol,optimal2050
 gLRTH,cran
 glscalibrator,fabbiologia
@@ -11172,6 +11175,7 @@ HMMextra0s,cran
 HMMHSMM,cran
 hmmm,cran
 HMMpa,bips-hb
+hmmr,depmix
 HMMRel,mgamiz
 HMMscpg,cran
 hmmTensor,kokitsuyuzaki
@@ -11242,6 +11246,7 @@ hover,r4fun
 howler,ashbaldry
 howManyImputations,josherrickson
 howzatR,lukelockley
+Hozo,sepehr-khsrv
 hpa,bogdanpotanin
 HPAanalyze,bioc
 hpackedbubble,r-stata
@@ -11419,6 +11424,7 @@ hypergraph.sizing,tjk23
 hyperoverlap,matildabrown
 hyperSpec,r-hyperspec
 hypertext,sigflux
+hyperutils,hyperpkpd
 hypervolume,bblonder
 HYPEtools,rcapell
 hypoRF,hedigers
@@ -12935,6 +12941,7 @@ lagged,geobosh
 LAGOSNE,jsta
 LAGOtrials,correspondmerchant
 laGP,rbgramacy
+lagprotest,diogoprov
 lagsarlmtree,zeileis
 LagSequential,bpoconnor
 Lahman,cdalzell
@@ -15661,6 +15668,7 @@ msaenet,nanxstats
 msamp,m-fer1
 msaR,zachcp
 msarima,danigiro
+MSARM,jmuelleo
 MsBackendMassbank,bioc
 MsBackendMassIVE,bioc
 MsBackendMetaboLights,bioc
@@ -17053,7 +17061,7 @@ OECD,expersso
 OECDdata,alekrutkowski
 oecdoda,econdataverse
 OEFPIL,cran
-oeis.tools,oeistools
+oeis.tools,mathopentools
 oeli,loelschlaeger
 oem,jaredhuling
 oenb,franzmohr
@@ -18472,7 +18480,7 @@ pivotea,matutosi
 pivottabler,cbailiss
 piwikproR,dfv-ms
 pixarfilms,erictleung
-pixelclasser,ropensci
+pixelclasser,carlosrealr
 pixelpuzzle,rolkra
 pixels,javierluraschi
 pixiedust,nutterb
@@ -20053,7 +20061,7 @@ radiatR,johnkirwan
 RadioGx,bioc
 RadioSonde,dnychka
 radir,dmorinya
-radlibs,cran
+radlibs,stephanie-nebulock
 RadOnc,reidt03
 radous,feddelegrand7
 radsafer,markhogue
@@ -20486,6 +20494,7 @@ rcoder,nyuglobalties
 RCognito,sanjayshetty01
 rCoinbase,jgquantscripts
 rcoins,cityriverspaces
+rcolapi,paulesantos
 RColetum,geo-sapiens
 rcollectadhd,jmnolan9
 Rcollectl,bioc
@@ -22412,6 +22421,7 @@ rtfqc,xianhuazeng
 rTG,jernejjevsenak
 rtgstat,selesnow
 Rthingsboard,ddorch
+rthologs,igordot
 rticles,rstudio
 rticulate,stefanocoretta
 rtide,millerlp
@@ -22799,6 +22809,7 @@ SAScii,ajdamico
 sasctl,sassoftware
 SASdates,imaheshdivakaran
 saseR,bioc
+SAShiny,procogia
 sasif,chandrt23-lang
 sasLM,cran
 SASmarkdown,hemken
@@ -23481,7 +23492,7 @@ SetTest,zwulab
 settings,markvanderloo
 settingsSync,notplancha
 setweaver,nicolasleenaerts
-setwidth,ptuc-stats
+setwidth,ptuc-stats-old
 Seurat,satijalab
 SeuratExplorer,fentouxungui
 SeuratObject,satijalab
@@ -23650,7 +23661,7 @@ shinyChakraSlider,stla
 shinyChakraUI,stla
 shinychat,posit-dev
 shinyChatR,julianschmocker
-shinyCLT,ptuc-stats
+shinyCLT,ptuc-stats-old
 shinyCohortBuilder,r-world-devs
 shinyCox,harryc598
 shinycroneditor,semipublicdlf
@@ -25026,6 +25037,7 @@ SRS,lukasbeule
 srsbench,chrislongros
 SRscore,fusk-kpu
 srt,k5cents
+srtcleanerfr,lescribeaudio
 SRTtools,chihangchen
 srvyr,gergness
 ss3sim,ss3sim
@@ -25676,7 +25688,7 @@ survival,therneau
 SurvivalClusteringTree,luyouepiusf
 survivalGPU,jeanfeydy
 survivalmodels,foucher-y
-survivalMPL,ptuc-stats
+survivalMPL,ptuc-stats-old
 survivalPLANN,chupverse
 survivalREC,gsoutinho
 survivalROC,paramita-sc
@@ -26882,7 +26894,6 @@ tradesimr,oliverlds
 tradestatistics,ropensci
 Trading,sa-ccr
 TrafficBDE,okgreece
-trafficCAR,cran
 TraianProt,bioc
 traineR,promidat
 trainR,villegar
