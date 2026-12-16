@@ -1,5 +1,10 @@
 [
   {
+    "package": "hera",
+    "maintainer": "Romain François <romain@tada.science>",
+    "url": "https://github.com/cran/hera"
+  },
+  {
     "package": "operators",
     "maintainer": "Romain Francois <romain@tada.science>",
     "url": "https://github.com/romainfrancois/operators"
