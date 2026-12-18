@@ -1802,6 +1802,12 @@
     "registry": "bioc"
   },
   {
+    "package": "cascadeR",
+    "maintainer": "Apratim Mitra <apratim.mitra@gmail.com>",
+    "url": "https://github.com/nichd-bspc/cascader",
+    "registry": "bioc"
+  },
+  {
     "package": "casper",
     "maintainer": "David Rossell <rosselldavid@gmail.com>",
     "url": "https://github.com/davidrusi/casper",
@@ -2199,7 +2205,7 @@
   },
   {
     "package": "ChIPexoQual",
-    "maintainer": "ERROR",
+    "maintainer": "Rene Welch <welch@stat.wisc.edu>",
     "url": "https://github.com/welch16/chipexoqual",
     "registry": "bioc"
   },
@@ -3162,6 +3168,12 @@
     "package": "cycle",
     "maintainer": "Matthias Futschik <mfutschik@ualg.pt>",
     "url": "https://git.bioconductor.org/packages/cycle",
+    "registry": "bioc"
+  },
+  {
+    "package": "CycleMix",
+    "maintainer": "Tallulah Andrews <tallulandrews@gmail.com>",
+    "url": "https://github.com/tallulandrews/cyclemix",
     "registry": "bioc"
   },
   {
@@ -7481,7 +7493,7 @@
   {
     "package": "LoomExperiment",
     "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
-    "url": "https://git.bioconductor.org/packages/LoomExperiment",
+    "url": "https://github.com/bioconductor/loomexperiment",
     "registry": "bioc"
   },
   {
@@ -7918,7 +7930,7 @@
   },
   {
     "package": "megadepth",
-    "maintainer": "David Zhang <david.zhang.12@ucl.ac.uk>",
+    "maintainer": "Leonardo Collado-Torres <lcolladotor@gmail.com>",
     "url": "https://github.com/lieberinstitute/megadepth",
     "registry": "bioc"
   },
@@ -8478,6 +8490,12 @@
     "package": "miRcomp",
     "maintainer": "Matthew N. McCall <mccallm@gmail.com>",
     "url": "https://git.bioconductor.org/packages/miRcomp",
+    "registry": "bioc"
+  },
+  {
+    "package": "miREA",
+    "maintainer": "Zhesi Zhang <zhesizhang07@gmail.com>",
+    "url": "https://github.com/laixn/mirea",
     "registry": "bioc"
   },
   {
@@ -9743,8 +9761,8 @@
   },
   {
     "package": "openPrimeR",
-    "maintainer": "Matthias Döring <matthias-doering@gmx.de>",
-    "url": "https://git.bioconductor.org/packages/openPrimeR",
+    "maintainer": "Matthias Heiter <matthias-doering@gmx.de>",
+    "url": "https://github.com/mattheiter/openprimer",
     "registry": "bioc"
   },
   {
@@ -11597,7 +11615,7 @@
   },
   {
     "package": "rifiComparative",
-    "maintainer": "ERROR",
+    "maintainer": "Loubna Youssar <lyoussar@gmail.com>",
     "url": "https://github.com/cyanolabfreiburg/rificomparative",
     "registry": "bioc"
   },
@@ -12085,6 +12103,12 @@
     "package": "S4Vectors",
     "maintainer": "Hervé Pagès <hpages.on.github@gmail.com>",
     "url": "https://github.com/bioconductor/s4vectors",
+    "registry": "bioc"
+  },
+  {
+    "package": "SACAT",
+    "maintainer": "Yiqian Zhang <zhang.16383@osu.edu>",
+    "url": "https://github.com/statwright/sacat",
     "registry": "bioc"
   },
   {
@@ -13327,6 +13351,12 @@
     "package": "spammR",
     "maintainer": "Sara Gosline <sara.gosline@pnnl.gov>",
     "url": "https://github.com/pnnl-compbio/spammr",
+    "registry": "bioc"
+  },
+  {
+    "package": "SpaMTP",
+    "maintainer": "Tianyao Lu <lu.t@wehi.edu.au>",
+    "url": "https://github.com/spamtp-project/spamtp",
     "registry": "bioc"
   },
   {
@@ -14701,6 +14731,12 @@
     "package": "Tweedieverse",
     "maintainer": "Nalin Arora <naa4050@med.cornell.edu>",
     "url": "https://github.com/himelmallick/tweedieverse",
+    "registry": "bioc"
+  },
+  {
+    "package": "TweedSpot",
+    "maintainer": "Nalin Arora <naa4050@med.cornell.edu>",
+    "url": "https://github.com/himelmallick/tweedspot",
     "registry": "bioc"
   },
   {

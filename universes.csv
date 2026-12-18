@@ -554,6 +554,7 @@ allodb,ropensci
 allofus,roux-ohdsi
 allometry,tabe
 allomr,ziegenknauff
+allostaticR,gpimentel14
 Allspice,cran
 ALLSPICER,wlu04
 alluvial,mbojan
@@ -2972,6 +2973,7 @@ carwatch,carwatch-tools
 CAs,ugroempi
 Cascade,fbertran
 CascadeData,fbertran
+cascadeR,bioc
 cascadeSelect,stla
 cascadess,nteetor
 CASCORE,cran
@@ -5113,6 +5115,7 @@ cxreg,yk748
 cxxfunplus,maverickg
 cyanoFilter,bioc
 cycle,bioc
+CycleMix,bioc
 cyclestreets,cyclestreets
 cyclicwave,cran
 cyclocomp,gaborcsardi
@@ -5703,6 +5706,7 @@ depthR,penny4nonsense
 depthTools,aurora-torrente
 DEqMS,bioc
 DER,cran
+derank,leeyeondong
 DeRezende.Ferreira,giosvialx
 derfinder,bioc
 derfinderHelper,bioc
@@ -6811,7 +6815,6 @@ ecolRxC,cran
 ecolTest,hugosal
 EcoMetrics,mutuasam
 EconAndProdEfficiency,tanujrlbcau
-EconCausal,isadorenabi
 econdatasets,econdataverse
 econdataverse,econdataverse
 econet,change-prin
@@ -8370,7 +8373,7 @@ fitteR,markusboenn
 FitUltD,jcval94
 fitur,tomroh
 fitVARMxID,jeksterslab
-FitVerse,cran
+FitVerse,karunaredz
 fitzRoy,jimmyday12
 fivethirtyeight,rudeboybert
 fixedCV,rpkgarcia
@@ -11197,6 +11200,7 @@ HOasso,albertoarcagni
 hobbs,hobbs-dev
 hoboR,leboldus-lab
 hockeystick,cortinah
+hodgerank,nkorf
 HodgesTools,tyler-hansen
 HOIF,cxy0714
 HOIFCar,cran
@@ -13048,6 +13052,7 @@ lavaangui,karchjd
 lavaanPlot,alishinski
 lavacreg,chkiefer
 lavaSearch2,bozenne
+lavDiag,reckak
 lavinteract,g-corbelli
 LAWBL,jinsong-chen
 lawstat,gelyulia-source
@@ -13215,6 +13220,7 @@ leunbachR,pgmj
 levelSets,rrprf
 levi,bioc
 levitate,lewinfox
+LEWIS,bitansa
 LexFindR,comp-cogneuro-lang
 lexicon,trinker
 lexiconPT,sillasgonzaga
@@ -14935,7 +14941,7 @@ minirocketR,cran
 miniUI,rstudio
 minMSE,sebastianoschneider
 minorparties,gerckentheodore
-minpack.lm,k-m-m
+minpack.lm,cran
 minqa,r-forge
 minque,jacks306
 minsample1,anik4322
@@ -14956,6 +14962,7 @@ mirai,r-lib
 miRBaseConverter,bioc
 miRcomp,bioc
 MIRDD,mtakahashi123
+miREA,bioc
 miRecSurv,dmorinya
 MIRES,stephensrmmartin
 mirIntegrator,bioc
@@ -15188,6 +15195,7 @@ mlr3automl,mlr-org
 mlr3batchmark,mlr-org
 mlr3benchmark,mlr-org
 mlr3cluster,mlr-org
+mlr3cmprsk,mlr-org
 mlr3data,mlr-org
 mlr3db,mlr-org
 mlr3fairness,mlr-org
@@ -17003,6 +17011,7 @@ occugene,bioc
 occumb,fukayak
 occupancy,ben-oneill
 occupationMeasurement,occupationmeasurement
+OccurrenceCleaner,gcol33
 ocd,cran
 oce,dankelley
 oceanexplorer,martinschobben
@@ -20788,7 +20797,6 @@ rebus.unicode,richierocks
 RECA,nanxstats
 recalibratiNN,cmusso86
 recapr,mbtyers
-RecAssoRules,louisraimbault
 recastlessons,vladbazon
 receptiviti,receptiviti
 recexcavAAR,isaakiel
@@ -22632,6 +22640,7 @@ s7contract,sounkou-bioinfo
 S7schema,novonordisk-opensource
 saber,cornball-ai
 sabre,nowosad
+SACAT,bioc
 saccadr,alexander-pastukhov
 SACCR,sa-ccr
 saCI,cxxhorrible
@@ -24535,6 +24544,7 @@ spam,reinhardfurrer
 spam64,reinhardfurrer
 spaMM,f-rousset
 spammR,bioc
+SpaMTP,bioc
 Spaniel,bioc
 spanish,ropenspain
 spanishoddata,ropenspain
@@ -26007,6 +26017,10 @@ tame,laksafoss
 tampaBayOpenData,jaclenga
 tanaka,riatelab
 TANDEM,nanne-aben
+tandemlogbook,meharpsingh
+tandemparity,meharpsingh
+tandempdv,meharpsingh
+tandemverse,meharpsingh
 tanggle,bioc
 TangledFeatures,allen-1242
 tangram,spgarbet
@@ -27324,6 +27338,7 @@ tweeDEseq,bioc
 tweedie,peterkdunn
 tweedieDistr,stefanodamato
 Tweedieverse,bioc
+TweedSpot,bioc
 tweenr,thomasp85
 tweetcheck,wurli
 twenty48,rossellhayes
