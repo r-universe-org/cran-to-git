@@ -1523,6 +1523,7 @@ bayesEO,e-sensing
 BayesERtools,genentech
 BayesESS,github-js
 bayesestdft,roy-sr-007
+BayesETS,lorenzozambon
 BayesFactor,richarddmorey
 BayesFBHborrow,cran
 BayesFluxR,cran
@@ -2085,7 +2086,7 @@ BiocNeighbors,bioc
 biocohort,samuelbharti
 biocompute,sbg
 BioCor,bioc
-BiocParallel,bioconductor
+BiocParallel,bioc
 BiocPkgDash,bioc
 BiocPkgTools,bioc
 BioCro,biocro
@@ -2503,6 +2504,7 @@ BPM,cran
 bpmnVisualizationR,process-analytics
 bpnreg,joliencremers
 bpp,numbersman77
+bppg,bioc
 bpr,laura-dangelo
 BPrinStratTTE,boehringer-ingelheim
 bptips,cran
@@ -5189,6 +5191,7 @@ dagitty,jtextor
 dagLogo,bioc
 dagR,cran
 dagwood,cran
+dahcalc,agdamsbo
 dail,igorlaltuf
 DAIME,niklashohmann
 daiquiri,ropensci
@@ -5731,6 +5734,7 @@ DescriptiveRepresentationCalculator,cjerzak
 DescriptiveStats.OBeu,okgreece
 DescriptiveWH,william-hc
 descriptr,rsquaredacademy
+DescriptStat,ntare2013
 descstat,ycroissant
 descstatsr,harryyy213
 descsuppR,fkueck
@@ -8274,6 +8278,7 @@ FinCal,felixfan
 finch,ropensci-archive
 FinCovRegularization,yanyachen
 FIND,cran
+FinDataClean,ntare2013
 findGSEP,sperfu
 findInFiles,stla
 findInGit,stla
@@ -8974,7 +8979,7 @@ FuzzyM,petukhovaalina-tech
 FuzzyNumbers,gagolews
 FuzzyPovertyR,airdede
 FuzzyQ,ligophorus
-FuzzyR,cran
+FuzzyR,chaouon
 FuzzyRandom,gunjanaggrwal
 FuzzyResampling,mroman-ibs
 fuzzySim,ambarbosa
@@ -9014,6 +9019,7 @@ GAD,cran
 GADAG,magalichampion
 gadget3,gadget-framework
 gadjid,sweichwald
+gaffke,cran
 gaga,bioc
 GAGAs,cran
 GAGBLUP,cran
@@ -9334,6 +9340,7 @@ GeneScape,qigao1
 GeneScoreR,arissyntakas
 GeneSelectMMD,bioc
 geneset,reedliu
+geneSetSimplifyR,bioc
 GENESIS,bioc
 GenEst,ddalthorp
 GeneStructureTools,bioc
@@ -9515,7 +9522,7 @@ geospt,amsantac
 geosptdb,carlosm77
 geostan,connordonegan
 geostats,pvermees
-geostatsp,r-forge
+geostatsp,eborgnine
 GEOsubmission,bioc
 geotargets,ropensci
 GeoTcgaData,bioc
@@ -11669,6 +11676,7 @@ IFMCDM,a-dudek-ue
 ifo,m-muecke
 iForecast,cran
 ifpd,mubarakfadhlul
+IFRF,yeasinstat
 ifs,siacus
 IFTPredictor,mudithabo
 ig.degree.betweenness,benyamindsmith
@@ -13135,6 +13143,7 @@ leafareaR,agrobioestat
 leafdown,andreash0
 leafem,r-spatial
 leafgl,r-spatial
+LeafInjuryR,wilhanvalasco
 leaflegend,tomroh
 leaflet,rstudio
 leaflet.extras,trafficonese
@@ -13439,6 +13448,7 @@ llama,larskotthoff
 llamaR,zabis13
 llm.api,cornball-ai
 LLMAgentR,knowusuboaky
+llmClassificR,hfgolino
 llmclean,sadikulislamiasri-hub
 llmcoder,shiyangzheng
 llmflow,zaoqu-liu
@@ -14943,7 +14953,7 @@ minMSE,sebastianoschneider
 minorparties,gerckentheodore
 minpack.lm,cran
 minqa,r-forge
-minque,jacks306
+minque,cran
 minsample1,anik4322
 minsample2,anik4322
 minSNPs,ludwighoon
@@ -17861,6 +17871,7 @@ pastboon,taherimo
 pastclim,evolecolgroup
 pasteAsComment,stla
 pastecs,sciviews
+PastMoments,gilles-didier
 PASWR,alanarnholt
 PASWR2,alanarnholt
 patchDVI,dmurdoch
@@ -18475,6 +18486,7 @@ pipeliner,alexioannides
 pipeR,renkun-ken
 pipetime,cygei
 PIPETS,bioc
+pippy,timtaylor
 pipr,worldbank
 piqp,predict-epfl
 Pirat,bioc
@@ -18642,6 +18654,7 @@ plotrr,lobsterbush
 plotscale,bergsmat
 plotscaper,bartonicek
 plotSEMM,philchalmers
+plotsizing,jcrodriguez1989
 plotthis,pwwang
 PlotTools,ms609
 plotwidgets,january3
@@ -20415,6 +20428,7 @@ Rcatch22,hendersontrent
 rcatfish,sborstein
 RCaucTile,lingconlab
 RcausalEGM,teddy880
+Rcausality,kzst
 rCausalMGM,pbenos-uf
 rcausim,cran
 rCBA,jaroslav-kuchar
@@ -20868,6 +20882,7 @@ RedisParam,bioc
 redist,alarm-redist
 redistmetrics,alarm-redist
 redistverse,alarm-redist
+RedKinNet,paolodalena
 redland,ropensci
 redlist,stangandaho
 redlistr,red-list-ecosystem
@@ -21158,7 +21173,7 @@ restimizeapi,thospfuller
 RESTK,cran
 RestoreNet,delcore-luca
 restrictR,gcol33
-restriktor,cran
+restriktor,leonardv
 RestRserve,rexyai
 result,soumyaray
 resultcheck,kv9898
@@ -22581,6 +22596,7 @@ rwevalidate,tavakohr
 rwfec,aljgutier
 RWgraph,msaferr
 rwhatsapp,jbgruber
+rwhiterabbit,lauyeehow1986-hub
 Rwhois,bcable
 rwicc,morrison-lab
 RWiener,yeagle
@@ -22820,7 +22836,7 @@ SAScii,ajdamico
 sasctl,sassoftware
 SASdates,imaheshdivakaran
 saseR,bioc
-SAShiny,procogia
+SAShiny,polykode-org
 sasif,chandrt23-lang
 sasLM,cran
 SASmarkdown,hemken
@@ -23669,6 +23685,7 @@ shinybrms,fweber144
 shinybrowser,daattali
 shinyBS,federicomarini
 shinybusy,dreamrs
+shinybws,cran
 shinyChakraSlider,stla
 shinyChakraUI,stla
 shinychat,posit-dev
@@ -23829,6 +23846,7 @@ SIBERG,cran
 sicegar,hardin47
 sicher,feddelegrand7
 siconvr,meirelesff
+SICoxCURE,mohamedyassirerrahmani
 SICtools,bioc
 sicure,cran
 SID,fkgruber
@@ -24450,6 +24468,7 @@ Sojourn,paulhibbing
 Sojourn.Data,paulhibbing
 sokoban,zhaolianghe
 solaR,oscarperpinan
+solaR2,solarization
 solarPos,jvandoninck
 solartime,earthyscience
 solidauthr,setmeld
@@ -25026,6 +25045,7 @@ squat,lmjl-alea
 SqueakR,osimon81
 squid,squidgroup
 squids,matherion
+squidSim,squidgroup
 sr,haythorn
 sra,lerouzic
 sRACIPE,bioc
@@ -26566,6 +26586,7 @@ tidysynthesis,urbaninstitute
 tidytable,markfairbanks
 tidyterra,dieghernan
 tidytext,juliasilge
+TidyTimeSeries,ntare2013
 tidytitanic,evamaerey
 tidytlg,pharmaverse
 tidytransit,r-transit
@@ -28771,7 +28792,6 @@ zmisc,torfason
 zoeppritz,jonathanlees
 zoib,cran
 zoid,noaa-nwfsc
-zoltr,reichlab
 ZonationR,thiago-cav
 zonebuilder,zonebuilders
 zonohedra,glenndavis52
@@ -28795,7 +28815,6 @@ ztils,zachpeagler
 ztpln,mattocci27
 ZTRecur,cran
 zTree,kirchkamp
-ztype,vincentguyader
 zubin,pedrobtz
 zucbor,pedrobtz
 zucrypt,pedrobtz

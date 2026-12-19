@@ -3,11 +3,5 @@
     "package": "BiocManager",
     "maintainer": "Marcel Ramos <marcel.ramos@sph.cuny.edu>",
     "url": "https://github.com/bioconductor/biocmanager"
-  },
-  {
-    "package": "BiocParallel",
-    "maintainer": "Jiefei Wang <jiefei0804@gmail.com>",
-    "url": "https://github.com/bioconductor/biocparallel",
-    "branch": "RELEASE_3_24"
   }
 ]

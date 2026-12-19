@@ -1309,6 +1309,12 @@
     "registry": "bioc"
   },
   {
+    "package": "BiocParallel",
+    "maintainer": "Jiefei Wang <jiefei0804@gmail.com>",
+    "url": "https://github.com/bioconductor/biocparallel",
+    "registry": "bioc"
+  },
+  {
     "package": "BiocPkgDash",
     "maintainer": "Marcel Ramos <marcel.ramos@sph.cuny.edu>",
     "url": "https://github.com/bioconductor/biocpkgdash",
@@ -1541,6 +1547,12 @@
     "package": "borealis",
     "maintainer": "Garrett Jenkinson <gargar934@gmail.com>",
     "url": "https://git.bioconductor.org/packages/borealis",
+    "registry": "bioc"
+  },
+  {
+    "package": "bppg",
+    "maintainer": "Karin Schork <karin.schork@rub.de>",
+    "url": "https://github.com/mpc-bioinformatics/bppg",
     "registry": "bioc"
   },
   {
@@ -5388,6 +5400,12 @@
     "package": "GeneSelectMMD",
     "maintainer": "Weiliang Qiu <weiliang.qiu@gmail.com>",
     "url": "https://git.bioconductor.org/packages/GeneSelectMMD",
+    "registry": "bioc"
+  },
+  {
+    "package": "geneSetSimplifyR",
+    "maintainer": "Chiao-Yu Hsieh <chihs@dtu.dk>",
+    "url": "https://github.com/isoformanalysisgroup/genesetsimplifyr",
     "registry": "bioc"
   },
   {

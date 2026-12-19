@@ -3,5 +3,10 @@
     "package": "squid",
     "maintainer": "Hassen Allegue <h.all@disroot.org>",
     "url": "https://github.com/squidgroup/squid"
+  },
+  {
+    "package": "squidSim",
+    "maintainer": "Joel Pick <joel.l.pick@gmail.com>",
+    "url": "https://github.com/squidgroup/squidsim"
   }
 ]

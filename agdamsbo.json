@@ -1,5 +1,10 @@
 [
   {
+    "package": "dahcalc",
+    "maintainer": "Andreas Gammelgaard Damsbo <agdamsbo@clin.au.dk>",
+    "url": "https://github.com/agdamsbo/dahcalc"
+  },
+  {
     "package": "REDCapCAST",
     "maintainer": "Andreas Gammelgaard Damsbo <andreas@gdamsbo.dk>",
     "url": "https://github.com/agdamsbo/redcapcast"

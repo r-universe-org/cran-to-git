@@ -11,6 +11,12 @@
     "url": "https://github.com/cran/diseasemapping"
   },
   {
+    "package": "geostatsp",
+    "maintainer": "Patrick Brown <patrick.borgnine@gmail.com>",
+    "url": "https://github.com/eborgnine/diseasemapping",
+    "subdir": "pkg/geostatsp"
+  },
+  {
     "package": "mapmisc",
     "maintainer": "Patrick Brown <patrick.brown@utoronto.ca>",
     "url": "https://github.com/cran/mapmisc"
