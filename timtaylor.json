@@ -14,7 +14,8 @@
   {
     "package": "pippy",
     "maintainer": "Tim Taylor <tim.taylor@hiddenelephants.co.uk>",
-    "url": "https://github.com/cran/pippy"
+    "url": "https://codeberg.org/timtaylor/pippy",
+    "subdir": "pkg"
   },
   {
     "package": "ronfig",

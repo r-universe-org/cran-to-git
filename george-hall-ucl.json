@@ -3,5 +3,11 @@
     "package": "dawnn",
     "maintainer": "George Hall <george.hall@ucl.ac.uk>",
     "url": "https://github.com/george-hall-ucl/dawnn"
+  },
+  {
+    "package": "friendlycells",
+    "maintainer": "George Hall <george.hall@ucl.ac.uk>",
+    "url": "https://github.com/george-hall-ucl/friendlycells",
+    "subdir": "R"
   }
 ]

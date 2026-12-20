@@ -660,13 +660,6 @@
     "subdir": "pkg/smacofx"
   },
   {
-    "package": "SpatialExtremes",
-    "maintainer": "Mathieu Ribatet <mathieu.ribatet@ec-nantes.fr>",
-    "url": "https://github.com/r-forge/spatialextremes",
-    "subdir": "pkg",
-    "registry": "archived"
-  },
-  {
     "package": "stabledist",
     "maintainer": "Martin Maechler <maechler@stat.math.ethz.ch>",
     "url": "https://github.com/r-forge/rmetrics",

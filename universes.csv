@@ -930,6 +930,7 @@ arg,ngreifer
 ArgentinAPI,lightbluetitan
 Argentum,thomasartopoulos
 ARGHelpR,kfarleigh
+argitect,jokergoo
 argminCS,xu3cl4
 argo,shihao-yang
 argoFloats,argocanada
@@ -1335,7 +1336,7 @@ baffle,j-moravec
 bage,bayesiandemography
 bagged.outliertrees,rafajpsantos
 baggingbwsel,rubenfcasal
-baggingReserve,heirofisildur
+baggingReserve,cran
 baggr,wwiecek
 BAGofT,cran
 BAGS,bioc
@@ -7554,6 +7555,7 @@ evbsreg,raydonal
 eVCGsampler,sanofi-public
 EVchargcost,cran
 evclass,cran
+evclust,cran
 EvCombR,cran
 evd,ste6an-hub
 evdbayes,ste6an-hub
@@ -7600,6 +7602,7 @@ evoper,antonio-pgarcia
 EvoPhylo,tiago-simoes
 evoTS,klvoje
 evprof,resourcefully-dev
+evreg,cran
 evsim,resourcefully-dev
 evt0,lbelzile
 evtree,thomasgrubinger-svg
@@ -8431,6 +8434,7 @@ flexCountReg,jwood-iastate
 flexCWM,cran
 flexdashboard,rstudio
 FlexDir,nenedibri
+flexFD,cran
 flexFitR,apariciojohan
 FlexGAM,spiegele
 flexhaz,queelius
@@ -8820,6 +8824,7 @@ FRGEpistasis,bioc
 frheritage,mucau
 FRI,dromarnrc
 frictionless,ropensci
+friendlycells,george-hall-ucl
 friendlynumber,ethansansom
 friends,emilhvitfeldt
 fritools,fvafrcu
@@ -9685,6 +9690,7 @@ ggeasy,jonocarroll
 GGEBiplots,sdumble1
 ggEDA,ccicb
 ggeffects,strengejacke
+ggelato,yvesypher
 ggenealogy,cran
 GGenemy,andytai7
 ggerror,iamyannc
@@ -13588,6 +13594,7 @@ logicFS,bioc
 LogicReg,cran
 logihist,cran
 login,jbryer
+LogisNormIntegral,li-ruijie
 logistf,georgheinze
 logistic4p,johnnyzhz
 LogisticCopula,cran
@@ -14043,6 +14050,7 @@ marginalizedRisk,youyifong
 MarginalMaxTest,canyi-chen
 MarginalMediation,tysonstanley
 marginme,samuel-watson
+marginplyr,sayuks
 margins,bbolker
 marimekko,gogonzo
 MarineChain,ikemillar
@@ -14704,6 +14712,7 @@ metricT,akimura753
 metrictrails,metrictrails
 metrix,juanmac17
 metro,k5cents
+metrodag,hdbt
 metRology,cran
 metropolis,alexpkeil1
 metrosp,viniciusoike
@@ -15367,6 +15376,7 @@ modeldiagramR,glinse-stat
 modelenv,tidymodels
 Modeler,cran
 modelfree,kzychaluk
+modelgate,adetutu-web
 modelimpact,peerchristensen
 modelimportance,mkim425
 modeLLtest,shanascogin
@@ -15536,7 +15546,7 @@ mosclust,anacletolab
 mosdef,bioc
 MOsemiind,cran
 MOSim,bioc
-mospiR,saketkc
+mospiR,saketlab
 mossyforest,timothyzshen
 MOST,dziakj1
 mosum,haeran-cho
@@ -16360,7 +16370,7 @@ NEpiC,cran
 neptune,neptune-ai
 nerfplus,tiffanymtang
 nert,ropensci
-nesstarR,saketkc
+nesstarR,saketlab
 nestable,derekunderwood
 NeStage,raymondltremblay
 nestcolor,insightsengineering
@@ -16553,6 +16563,7 @@ NHSRdatasets,nhs-r-community
 NHSRplotthedots,nhs-r-community
 NHSRwaitinglist,nhs-r-community
 nhstplot,nilsmy
+NHSWaitRisk,zerish12
 niaidMI,nmorris-lilly
 niarules,firefly-cpp
 nic,thiyangt
@@ -17854,7 +17865,7 @@ partitions,robinhankin
 partools,matloff
 partR2,mastoffel
 partsm,matthieustigler
-parttime,dgkf
+parttime,humanpred
 parttree,grantmcdermott
 party,thothorn
 partycoloR,lwarode
@@ -23900,6 +23911,7 @@ sigvar,bioc
 SIHR,zywang0701
 SII,euphonic-euphemism
 siie,cran
+sikdr,jiayangx-sustech
 siland,martin-biosp
 silentema,hsiutingyu
 SILFS,cran
@@ -24676,7 +24688,6 @@ spatialEco,jeffreyevans
 SpatialEpi,rudeboybert
 SpatialExperiment,bioc
 SpatialExperimentIO,bioc
-SpatialExtremes,r-forge
 spatialFDA,bioc
 SpatialFeatureExperiment,bioc
 spatialGE,cran
@@ -25301,7 +25312,7 @@ StatRec,cran
 stats19,ropensci
 stats4teaching,estebancabello
 statsapps,vbaliga
-statsearchanalyticsr,sditools
+statsearchanalyticsr,searchdiscovery
 statsExpressions,indrajeetpatil
 statsr,statswithr
 StatsTFLValR,kalsem
@@ -25694,6 +25705,7 @@ surveydown,surveydown-dev
 surveyexplorer,liamhaller
 surveyframe,mohammedalisharafuddin
 surveygraph,surveygraph
+surveyIDmasker,francescozany
 SurveyNCD,stataid-research-lab
 surveynnet,237triangle
 surveyplanning,csblatvia
@@ -26019,7 +26031,6 @@ tagtools,animaltags
 tAI,mariodosreis
 tailcdf,viakovlev
 TailClassifier,cran
-tailDepFun,akiriliouk
 TailID,cran
 tailloss,igollini
 tailor,tidymodels
@@ -27005,6 +27016,7 @@ traveltime,idem-lab
 traveltimeR,traveltime-dev
 trawl,almutveraart
 trc,cran
+trca,raminasotoudeh
 TRD,cran
 trdist,cran
 treasury,m-muecke
@@ -27559,6 +27571,7 @@ univariateML,jonasmoss
 UniversalCVI,nwiroonsri
 universalmotif,bioc
 universals,poissonconsulting
+UniversalShrink,alexisderumigny
 universe,ropensci
 univOutl,cran
 UnivRNG,bernice0321
