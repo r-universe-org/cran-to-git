@@ -108,6 +108,7 @@ acledR,dtacled
 aclhs,vargaslab
 ACME,bioc
 acmgscaler,badonyi
+acmgvalidator,cran
 ACNE,henrikbengtsson
 acnr,mpierrejean
 acopula,cran
@@ -2445,6 +2446,7 @@ BootMRMR,samarendra88
 bootnet,sachaepskamp
 bootPLS,fbertran
 BootPR,jh8080
+bootqcc,yamenetoo
 bootruin,baumgrt
 bootStateSpace,jeksterslab
 bootStepAIC,drizopoulos
@@ -2662,6 +2664,7 @@ bsreg,nk027
 BSS,cran
 BSSasymp,cran
 bssbinom,eliardocosta
+bssd,openpharma
 bsseq,bioc
 bssm,helske
 BSSoverSpace,cran
@@ -4259,6 +4262,7 @@ compositional.mle,queelius
 Compositionalasmr,cran
 Compositionalcln,cran
 CompositionalClust,cran
+CompositionalCRSE,cran
 CompositionalHDDA,cran
 CompositionalLASSO,cran
 CompositionalML,cran
@@ -5280,7 +5284,6 @@ datadict,tidyverse
 datadictionary,doctorbjones
 datadiff,thinkr-open
 DataDNA,tonyisfool
-datadogr,yutannihilation
 datadriftR,ugurdar
 DataEditR,dillonhammill
 dataexcept,diogoribeiro7
@@ -5861,6 +5864,7 @@ diagFDR,jacky11
 diagis,helske
 diagL1,kevinrodrigues100
 diagmeta,guido-s
+diagnosticSummary,overdodactyl
 DiagnostySize,cran
 diagonals,bquast
 DiagProgMeta,kusuri26
@@ -8610,6 +8614,7 @@ foodcalsearches,strawbellyapp-bit
 foodquotient,cran
 foodwebr,lewinfox
 foodwebWrapper,barryzee
+foosball3,pepijn-devries
 footballpenaltiesBL,lgstat
 footBayes,leoegidi
 footprint,acircleda
@@ -8951,6 +8956,7 @@ FunWithNumbers,cran
 furniture,tysonstanley
 furrr,futureverse
 fusedMGM,jaehyunparkbiostat
+fusednet,mmhb100
 fusedTree,jeroengoedhart
 fuseMLR,imbs-hl
 fusen,thinkr-open
@@ -9977,6 +9983,7 @@ giniCI,novidu
 GiniDecompLY,aambarek
 GiniDistance,cran
 giniVarCI,jfmunozrosas
+GiniWegNeg,emanuelaraffinetti-ops
 ginmappeR,bioc
 ginormal,smonto2
 GInSARCorW,subhadipdatta
@@ -10099,6 +10106,7 @@ glmpathcr,kelliejarcher
 glmpca,willtownes
 glmpermu,ubcxzhang
 GLMsData,peterkdunn
+glmseg,m-diabate
 GlmSimulatoR,gmcmacran
 glmSparseNet,bioc
 glmSTARMA,stmaletz
@@ -11382,6 +11390,7 @@ hwde,jhmaindonald
 HWEintrinsic,cran
 hwep,dcgerard
 hwig,robitalec
+HWInfoLSTM,ranjitstat
 hwordcloud,r-stata
 hwriter,greg-cotam
 hwsdr,bluegreen-labs
@@ -11463,7 +11472,6 @@ i18n,rich-iannone
 i3pack,solivella
 IAcsSPCR,johnjsl7
 iAdapt,alyssamv
-iadf,konradmayer
 IADT,cran
 iai,jackdunnnz
 ialiquor,nikdata
@@ -12536,6 +12544,7 @@ JoSAE,jonibio
 josaplay,mrchypark
 jose,r-lib
 jot,christopherkenny
+jouriepi,ghaith7777
 journalabbr,zoushucai
 journalR,epi-sam
 joyn,randrescastaneda
@@ -12589,6 +12598,7 @@ jtdm,giopogg
 jti,mlindsk
 jtools,jacob-long
 jubilee,slihn
+judgeaudit,pchi1606
 juicedown,kenjisato
 juicr,mjlajeunesse
 juicyjuice,rstudio
@@ -12807,6 +12817,7 @@ knitroff,danielgccr
 knitrProgressBar,rmflight
 knitxl,dreanod
 knn.covertree,flying-sheep
+KNN.normalization,javier-marchena-hurtado
 knnmi,bu-bgregor
 knnp,grasia
 KNNShiny,kartikeyabolar
@@ -13096,6 +13107,7 @@ lbreg,cran
 LBSPR,adrianhordyk
 lbugr,wickm
 LCAextend,cran
+lcamate,jcarlosgaviria
 lcars,leonawicz
 lcc,prof-thiagooliveira
 LCCkNN,gabrielforest
@@ -13947,8 +13959,8 @@ manhplot,cgrace1978
 manifesto,christopherkenny
 manifestoR,manifestoproject
 manifold,crossd
-ManifoldOptim,cran
-manifoldsR,gregorlueg
+ManifoldOptim,andrewraim
+manifoldsR,bixverse
 manipulate,jjallaire
 manipulateWidget,rte-antares-rpackage
 ManlyMix,xzhu20
@@ -14449,6 +14461,7 @@ MEDME,bioc
 medmod,raviselker
 medparser,oortelli
 medrxivr,ropensci
+medsamplesize,marsdu1989
 medScan,umich-cphds
 MEDseq,keefe-murphy
 MedxR,lightbluetitan
@@ -15918,6 +15931,7 @@ multigroup.vaccine,epiforesite
 MultiGroupO,caromillat
 MultiGroupSequential,marvels2031
 multiGSEA,bioc
+multihazard,yusufeminoglu
 multiHiCcompare,bioc
 MultiJoin,markusloecher
 MultiKink,chuangwan1994
@@ -18996,6 +19010,7 @@ powerNLSEM,jpirmer
 powerpkg,danieleweeks
 powerPLS,angeella
 powerprior,cran
+PowerRanger,cran
 PowerSDI,gabrielblain
 powerSurvEpi,weiliang
 powerTCR,bioc
@@ -20696,6 +20711,7 @@ Rdimtools,kisungyou
 Rdisop,bioc
 rdist,blasern
 Rdistance,tmcd82070
+rdittools,cran
 rdiversity,boydorr
 rdkitpyr,andreysamokhin
 rdlearn,kkawato
@@ -21161,6 +21177,7 @@ resLIK,sulkysubject37
 reslr,maeveupton
 resmush,dieghernan
 RESOLVE,bioc
+resolveR,gcol33
 resourcecode,resourcecode-project
 resourcecodedata,resourcecode-project
 resourcer,obiba
@@ -25312,7 +25329,7 @@ StatRec,cran
 stats19,ropensci
 stats4teaching,estebancabello
 statsapps,vbaliga
-statsearchanalyticsr,searchdiscovery
+statsearchanalyticsr,benrwoodard
 statsExpressions,indrajeetpatil
 statsr,statswithr
 StatsTFLValR,kalsem
@@ -25544,6 +25561,7 @@ stt.api,cornball-ai
 stuart,martscht
 studentlife,frycast
 studyStrap,gloewing
+stUPscales,jairoa-torres
 StuteTest,cran
 STV,jayemerson
 stxplore,sevvandi
@@ -27359,6 +27377,7 @@ TVMVP,erilill
 tvR,kisungyou
 tvReg,icasas
 tvrmst,ielbadisy
+TVSurvBART,gosicksky
 TVTB,bioc
 tvtools,srivastavbudugutta
 twang,burgette
@@ -27483,7 +27502,6 @@ ukhsadatR,silverfoxdoc
 ukpolice,evanodell
 Ularcirc,bioc
 UlavalSSD,aureliennicosiaulaval
-ulex,dime-worldbank
 ulid,eddelbuettel
 ulrb,pascoalf
 Ultimixt,cran
@@ -28417,6 +28435,7 @@ wizaRdry,belieflab
 wjake,wjakethompson
 wk,paleolimbot
 wkb,ianmcook
+wkNNMI,sdaberdaku
 wkpool,hypertidy
 wktmo,leoly2017
 WLogit,clavie3009
