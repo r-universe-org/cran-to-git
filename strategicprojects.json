@@ -153,6 +153,12 @@
     "subdir": "r"
   },
   {
+    "package": "siopr",
+    "maintainer": "André Leite <leite@castlab.org>",
+    "url": "https://github.com/strategicprojects/siop",
+    "subdir": "siopr"
+  },
+  {
     "package": "tantivyr",
     "maintainer": "André Leite <leite@castlab.org>",
     "url": "https://github.com/strategicprojects/tantivyr"

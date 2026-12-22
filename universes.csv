@@ -605,7 +605,7 @@ amapro,helgasoft
 AMAPVox,umr-amap
 AMARETTO,bioc
 amazonadsR,pablosanmar
-amazonasdatahub,onelsoncarvalho
+amazonasdatahub,amazonasdatahub
 amazons3R,pablosanmar
 amazonspR,pablosanmar
 ambient,thomasp85
@@ -2749,7 +2749,6 @@ BuSuCo,cran
 butcher,tidymodels
 butterfly,ropensci
 butterflyOptions,maheshpkumar
-ButtR,diogojackson
 BuyseTest,bozenne
 buzzMed,olfactorybulb
 Bvalue,zhaoyi1026
@@ -2829,6 +2828,7 @@ calendar,atfutures
 calendR,sidoruvigo
 calendRio,mschilli87
 CALF,jorufo
+calibcheck,hurcheson
 CALIBERrfimpute,cran
 calibmsm,alexpate30
 CalibraCurve,bioc
@@ -2922,6 +2922,7 @@ carbondata,charlescoverdale
 carbondate,tjheaton
 carbonpredict,david-leake
 carbonr,lilyclements
+carbr,castlaboratory
 carcass,fraenzi
 card,shah-in-boots
 card.pro,oobianom
@@ -3368,6 +3369,7 @@ cgwtools,cran
 chaidr,morimotoosamu
 chainbinomial,opisthokonta
 ChainLadder,mages
+chainlink,aqlt
 chameleon,orenbenkiki
 ChAMP,bioc
 chandwich,paulnorthrop
@@ -4286,7 +4288,7 @@ comprehenr,gdemin
 CompRiskRel,shikhartyagi
 compSPOT,bioc
 compstatslib,compstatslib
-compute.es,cran
+compute.es,acdelre
 ComradesM,impaug
 ComRiskModel,imranshakoor
 comsimitv,cran
@@ -6774,6 +6776,7 @@ ebx,nmayo-earthblox
 ec50estimator,alvesks
 ecan,matutosi
 eCAR,gpage2990
+ecatools,fcomunoz-githu
 ecb,expersso
 ecce,chuxinyuan
 Ecdat,sbgraves237
@@ -9715,6 +9718,7 @@ ggfocus,freguglia
 ggfootball,aymennasri
 ggforce,thomasp85
 ggforestplotR,thatoneguy006
+ggforma,shanlong-who
 ggformula,projectmosaic
 ggfortify,sinhrks
 ggfoundry,cgoo4
@@ -13248,6 +13252,7 @@ levelSets,rrprf
 levi,bioc
 levitate,lewinfox
 LEWIS,bitansa
+lex1dx,nsram
 LexFindR,comp-cogneuro-lang
 lexicon,trinker
 lexiconPT,sillasgonzaga
@@ -13867,7 +13872,7 @@ MACSQuantifyR,bioc
 MACSr,bioc
 mactivate,davezes
 maczic,nancyfcheng
-MAd,cran
+MAd,acdelre
 mada,r-forge
 maddison,expersso
 MaddisonData,sbgraves237
@@ -15185,6 +15190,7 @@ MleCensoR,shikhartyagi
 mlegp,gdancik
 mlelod,gregorsega
 mlergm,jrstew
+mlesky,emvolz-phylodynamics
 MLeval,crj32
 mlexperiments,kapsner
 mlf,kdpeterson51
@@ -15500,6 +15506,7 @@ MonotonicityTest,baolong281
 monreg,scottkosty
 Monte.Carlo.se,cran
 MonteCarloSEM,fatihorcan
+monteriskr,aryaanswain-13
 moocore,multi-objective
 MOODE,vkstats
 moodef,josesamos
@@ -16996,7 +17003,7 @@ nvctr,euctrl-pru
 nVennR2,vqf
 nvmix,mariushofert
 nwaa,laljeet
-nwsrfsr,cameronbracken
+nwsrfsr,noaa-nwrfc
 nycflights13,tidyverse
 nycflights23,moderndive
 nycOpenData,ropensci
@@ -23900,6 +23907,7 @@ sigclust,cran
 sigFeature,bioc
 siggenes,bioc
 SightabilityModel,jfieberg
+sightlines,gianmarcoalberti
 sights,bioc
 sigInt,ccrismancox
 sigmajs,johncoene
@@ -24119,6 +24127,7 @@ siniaR,paulesantos
 sinib,boxiangliu
 SINRELEF.LD,cran
 SINT,silvestro26
+siopr,strategicprojects
 SIP,acannis
 SIPDIBGE,gabriel-assuncao
 SIPETool,federicoviv
@@ -25853,6 +25862,7 @@ svyCausalGLM,shakeelatish05
 svycdiff,salernos
 svycoxme,bdrayton
 svydiags,cran
+svylearn,setrojalabs
 svylme,tslumley
 svyLocAdj,ksbakar
 svymargins,cran
@@ -27693,9 +27703,9 @@ uteals,phuse-org
 utest,jotlind
 utf8,krlmlr
 utf8ify,rolkra
-utile.tables,efinite
-utile.tools,efinite
-utile.visuals,efinite
+utile.tables,cran
+utile.tools,cran
+utile.visuals,cran
 utility,peterreichert
 utilityFunctionTools,sebastianoschneider
 utilsIPEA,ipea

@@ -1,5 +1,10 @@
 [
   {
+    "package": "mlesky",
+    "maintainer": "Erik Volz <erik.volz@gmail.com>",
+    "url": "https://github.com/emvolz-phylodynamics/mlesky"
+  },
+  {
     "package": "treestructure",
     "maintainer": "Erik Volz <erik.volz@gmail.com>",
     "url": "https://github.com/emvolz-phylodynamics/treestructure"

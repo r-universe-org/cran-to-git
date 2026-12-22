@@ -2,6 +2,7 @@
   {
     "package": "nwsrfsr",
     "maintainer": "Cameron Bracken <cameron.bracken@pnnl.gov>",
-    "url": "https://github.com/cran/nwsrfsr"
+    "url": "https://github.com/noaa-nwrfc/nwsrfs-hydro-models",
+    "subdir": "nwsrfsr"
   }
 ]
