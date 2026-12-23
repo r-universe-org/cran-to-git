@@ -2967,6 +2967,12 @@
     "registry": "bioc"
   },
   {
+    "package": "CPTACdata",
+    "maintainer": "Marcel Ramos <marcel.ramos@sph.cuny.edu>",
+    "url": "https://github.com/waldronlab/cptacdata",
+    "registry": "bioc"
+  },
+  {
     "package": "cpvSNP",
     "maintainer": "Caitlin McHugh <mchughc@uw.edu>",
     "url": "https://git.bioconductor.org/packages/cpvSNP",
@@ -11335,6 +11341,12 @@
     "package": "recountmethylation",
     "maintainer": "Sean K Maden <maden@ohsu.edu>",
     "url": "https://github.com/metamaden/recountmethylation",
+    "registry": "bioc"
+  },
+  {
+    "package": "recountWorkflow",
+    "maintainer": "Leonardo Collado-Torres <lcolladotor@gmail.com>",
+    "url": "https://github.com/lieberinstitute/recountworkflow",
     "registry": "bioc"
   },
   {

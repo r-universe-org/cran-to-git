@@ -1,5 +1,10 @@
 [
   {
+    "package": "Cohort2Trajectory",
+    "maintainer": "Markus Haug <markus.haug@ut.ee>",
+    "url": "https://github.com/healthinformaticsut/cohort2trajectory"
+  },
+  {
     "package": "CohortContrast",
     "maintainer": "Markus Haug <markus.haug@ut.ee>",
     "url": "https://github.com/healthinformaticsut/cohortcontrast"
@@ -8,5 +13,10 @@
     "package": "syrona",
     "maintainer": "Maarja Pajusalu <maarja.pajusalu@ut.ee>",
     "url": "https://github.com/healthinformaticsut/syrona"
+  },
+  {
+    "package": "TrajectoryMarkovAnalysis",
+    "maintainer": "Markus Haug <markus.haug@ut.ee>",
+    "url": "https://github.com/healthinformaticsut/trajectorymarkovanalysis"
   }
 ]

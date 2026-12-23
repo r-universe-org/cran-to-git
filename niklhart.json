@@ -1,5 +1,10 @@
 [
   {
+    "package": "compphysiol",
+    "maintainer": "Niklas Hartung <niklas.hartung@uni-potsdam.de>",
+    "url": "https://github.com/niklhart/compphysiol-r"
+  },
+  {
     "package": "kldest",
     "maintainer": "Niklas Hartung <niklas.hartung@gmail.com>",
     "url": "https://github.com/niklhart/kldest"

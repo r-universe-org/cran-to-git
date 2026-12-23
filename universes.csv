@@ -2362,6 +2362,7 @@ bnem,bioc
 bnlearn,scutari
 bnma,mikejseo
 bnmonitor,manueleleonelli
+bnmops,cran
 bnns,swarnendu-stat
 bnnSurvival,mnwright
 bnpa,eliascarvalho
@@ -2439,6 +2440,7 @@ bootf2,zhengguoxu
 bootGOF,marselscheer
 bootImpute,jwb133
 bootkmeans,ghashti-j
+bootlace,kestrel99
 bootLR,gsk3
 bootLRTpairwise,sagaranalytics
 bootmlm,marklhc
@@ -4077,6 +4079,7 @@ cogmod,dominiquemakowski
 coGPS,bioc
 cograph,sonsoleslp
 cohetsurr,laylaparast
+Cohort2Trajectory,healthinformaticsut
 cohortBuilder,r-world-devs
 cohortBuilder.db,r-world-devs
 CohortCharacteristics,darwin-eu
@@ -4282,12 +4285,14 @@ compound.Cox,takeshiemura1
 CompoundDb,bioc
 CompoundEvents,drought
 CompPareto,liuaber
+compphysiol,niklhart
 CompQuadForm,lafaye
 ComPrAn,bioc
 comprehenr,gdemin
 CompRiskRel,shikhartyagi
 compSPOT,bioc
 compstatslib,compstatslib
+CompStellation,kadenmuffett
 compute.es,acdelre
 ComradesM,impaug
 ComRiskModel,imranshakoor
@@ -4775,6 +4780,7 @@ CPsurv,cran
 cpsurvsim,camillejo
 cpsvote,reed-evic
 cpt,johanngb
+CPTACdata,bioc
 cptcity,ibarraespinosa
 CptNonPar,euanmcgonigle
 cpvSNP,bioc
@@ -6875,6 +6881,7 @@ eCV,agugonrey
 ed50,mousieur-g
 ed50simulation,raulwangfr
 eda4treeR,myaseen208
+EDAC,cran
 EDAForge,vinodhpmd
 edar,soutomas
 EDASeq,bioc
@@ -7864,7 +7871,6 @@ FADA,dcauseur
 FAdist,tpetzoldt
 FADPclust,cran
 faers,bioc
-faersquarterlydata,luisgarcez11
 FAfA,afarukkilic
 fahb,lictr
 fail,mllg
@@ -13306,6 +13312,7 @@ libr,dbosak01
 Libra,cran
 librarian,desiquintans
 librarysnapshot,petermeissner
+libsaemR,benzekry
 libstable4u,swihart
 LIC,guangbaog
 licoread,jogaudard
@@ -14621,6 +14628,7 @@ metalite.table1,elong0527
 metaLong,subirhait
 MetAlyzer,lu-group-ukhd
 metaMA,sblanck
+metamatsindiv,benzekry
 metamedian,stmcg
 metamer,eliocamp
 metamisc,smartdata-analysis-and-statistics
@@ -16268,6 +16276,7 @@ nasadata,eflores89
 nasapower,ropensci
 nasaweather,hadley
 nascaR.data,kylegrealis
+NashKG,cran
 naspaclust,bmlmcmc
 nat,natverse
 nat.nblast,natverse
@@ -16644,6 +16653,7 @@ nlmeVPC,ek-lee
 nlmixr2,nlmixr2
 nlmixr2auto,ucl-pharmacometrics
 nlmixr2autoinit,ucl-pharmacometrics
+nlmixr2bayes,nlmixr2
 nlmixr2data,nlmixr2
 nlmixr2est,nlmixr2
 nlmixr2extra,nlmixr2
@@ -19100,6 +19110,7 @@ praznik,mbq
 PRBMSdesigns,cran
 prcbench,evalclass
 prCGGM,alessiamapelli
+prcoords,artoria2e5
 prcr,jrosen48
 PRDA,claudiozandonella
 pre,marjoleinf
@@ -20031,6 +20042,7 @@ r2fireworks,oobianom
 r2glmm,bcjaeger
 R2HTML,nalimilan
 R2jags,suyusung
+r2lambda,discindo
 r2mlm,mkshaw
 R2MLwiN,r-forge
 R2OpenBUGS,uligges
@@ -20879,6 +20891,7 @@ recosystem,yixuan
 recount,bioc
 recount3,bioc
 recountmethylation,bioc
+recountWorkflow,bioc
 recoup,bioc
 RecoverMetricsR,hammadi-achour
 recruitlag,raymondltremblay
@@ -22439,7 +22452,7 @@ RSVSim,bioc
 rSWeeP,bioc
 rswipl,mgondan
 RSYC,ptompalski
-Rsymphony,r-forge
+Rsymphony,coin-or
 rsyncrosim,syncrosim
 rsyntax,kasperwelbers
 rsynthbio,synthesizebio
@@ -24490,7 +24503,7 @@ SoilFunctionality,tanujrlbcau
 SoilHyP,ullid
 soilhypfit,cran
 soilKey,hugomachadorodrigues
-SoilManageR,cran
+SoilManageR,oli-heller
 soilphysics,arsilva87
 SoilR,crlsierra
 SoilSaltIndex,cran
@@ -26982,6 +26995,7 @@ traittree,bmaitner
 traj,tchouangue
 trajectories,edzer
 TrajectoryGeometry,bioc
+TrajectoryMarkovAnalysis,healthinformaticsut
 TrajectoryUtils,bioc
 trajeR,gitedric
 trajmsm,awamaeva

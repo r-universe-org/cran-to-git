@@ -594,12 +594,6 @@
     "subdir": "pkg/ROptEst"
   },
   {
-    "package": "Rsymphony",
-    "maintainer": "Kurt Hornik <Kurt.Hornik@R-project.org>",
-    "url": "https://github.com/r-forge/rsymphony",
-    "subdir": "pkg"
-  },
-  {
     "package": "Rwave",
     "maintainer": "Jonathan M. Lees <jonathan.lees@unc.edu>",
     "url": "https://github.com/r-forge/rwave",
