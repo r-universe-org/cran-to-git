@@ -1,5 +1,11 @@
 [
   {
+    "package": "libqe",
+    "maintainer": "Cody L Marquart <cody.marquart@wisc.edu>",
+    "url": "https://github.com/epistemic-analytics/libqe",
+    "subdir": "R"
+  },
+  {
     "package": "ncodeR",
     "maintainer": "Cody L Marquart <cody.marquart@wisc.edu>",
     "url": "https://gitlab.com/epistemic-analytics/qe-packages/ncoder"

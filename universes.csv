@@ -748,7 +748,7 @@ AntibodyForests,cran
 AntibodyTiters,hkatomed
 anticlust,m-py
 antiProfiles,bioc
-antitrust,luciu5
+antitrust,oligopod
 antiword,ropensci
 AntsNet,ylevental
 AnVIL,bioc
@@ -1847,6 +1847,7 @@ betaper,luiscayuela
 betareg,zeileis
 betaregscale,evandeilton
 betaSandwich,jeksterslab
+betascoreBP,nma-nma-nma
 betaselectr,sfcheung
 betaStability,gaoyu19920914
 betategarch,cran
@@ -2379,6 +2380,7 @@ boa,brian-j-smith
 BoardGames,halipahaha
 BOBaFIT,bioc
 bocel,igornovaeslins
+bodcheck,marco-delacruz
 bodenmiller,yannabraham
 bodsr,dipad-fran-bryden
 bodycomp,gleidsonuern
@@ -2908,6 +2910,7 @@ capn,cran
 capnet,harryziyuhe
 CaPO4Sim,divadnojnarg
 capr,rluo
+capre,andystats
 Capsule,saadat-abu
 captain,alexym1
 capushe,lionning
@@ -3275,6 +3278,7 @@ censuspyrID,aripurwantosp
 centerline,atsyplenkov
 centiserve,cran
 centr,ryanzomorrodi
+centralplaces,yusufeminoglu
 centrifugeR,phamdn
 CEOdata,ceopinio
 CEoptim,cran
@@ -4240,7 +4244,7 @@ CompensAID,bioc
 compEpiTools,bioc
 comperank,echasnovski
 comperes,echasnovski
-competitiontoolbox,luciu5
+competitiontoolbox,oligopod
 CompExpDes,ashutoshdalal97
 CompGR,9437951970
 comphy,jfoadi
@@ -5294,6 +5298,7 @@ datadiff,thinkr-open
 DataDNA,tonyisfool
 datadriftR,ugurdar
 DataEditR,dillonhammill
+dataeuropa,randsley
 dataexcept,diogoribeiro7
 DataExplorer,boxuancui
 dataframeexplorer,ashrithssreddy
@@ -6306,7 +6311,7 @@ DOSPortfolio,statistics-in-portfolio-theory
 dosr,gabrielsotomayorl
 dosresmeta,alecri
 dostats,halpo
-dotCall64,cran
+dotCall64,reinhardfurrer
 dotenv,gaborcsardi
 dotgen,xiaoran831213
 DOtools,bioc
@@ -7503,6 +7508,7 @@ estimators,thechibo
 estimatr,declaredesign
 EstimDiagnostics,otryakhin-dmitry
 estimraw,cran
+EstimStableSDE,smanouab
 estmeansd,stmcg
 estprod,rrremedio
 esviz,cran
@@ -8234,6 +8240,7 @@ fgui,cran
 FHDI,cran
 fhir.resourcer,obiba
 fhircrackr,polar-fhir
+fhirviews,f-slg
 fHMM,loelschlaeger
 FHtest,ramonoller
 FI,dvdscripter
@@ -8398,6 +8405,7 @@ FitVerse,karunaredz
 fitzRoy,jimmyday12
 fivethirtyeight,rudeboybert
 fixedCV,rpkgarcia
+fixedincome,wilsonfreitas
 FixedPoint,s-baumann
 fixedTimeEvents,khliland
 fixerapi,evanodell
@@ -9371,6 +9379,7 @@ geneticae,jangelini
 genetics,warnes
 GeneticsPed,bioc
 GeneticSubsetter,ryan-graebner
+geneticumap,bioc
 GeNetIt,jeffreyevans
 GeneTonic,bioc
 geneviewer,nvelden
@@ -9823,6 +9832,7 @@ ggplot.multistats,flying-sheep
 ggplot2,tidyverse
 ggplot2.utils,insightsengineering
 ggplot2movies,hadley
+ggplot3d,gcol33
 ggplotAssist,cardiomoon
 ggplotgui,gertstulp
 ggplotify,guangchuangyu
@@ -11380,6 +11390,7 @@ hudr,cran
 hues,johnbaums
 huge,gatech-flash
 huggingfaceR,farach
+huGSVspliceR,bioc
 huito,flozanoisla
 HUM,cran
 humanFormat,dustin
@@ -12077,6 +12088,7 @@ interimApp,bbecker-bayer
 interleave,cran
 interlineaR,sylvainloiseau
 internetarchive,ropensci
+internetdata,internetdata
 InterNL,yeasinstat
 interp,cran
 interplot,sammo3182
@@ -13308,6 +13320,7 @@ libimath,tylermorganwall
 libipldr,jbgruber
 LiblineaR,dnalytics
 libopenexr,tylermorganwall
+libqe,epistemic-analytics
 libr,dbosak01
 Libra,cran
 librarian,desiquintans
@@ -13792,6 +13805,7 @@ ltable,cran
 LTASR,cran
 ltc,loukesio
 LTCDM,cran
+ltcodes,cran
 lterdatasampler,lter
 lterpalettefinder,lter
 ltertools,lter
@@ -13824,6 +13838,7 @@ lumbermark,gagolews
 lumi,bioc
 Luminescence,r-lum
 lunar,cran
+lunarcast,novrisuhermi
 lupa,sebollin
 lutz,ateucher
 luxR,johnkirwan
@@ -14722,6 +14737,7 @@ MethylSeekR,bioc
 methylSig,bioc
 methylTFR,bioc
 methylumi,bioc
+methylVCF,bioc
 MetID,bioc
 MetMashR,bioc
 MetNet,bioc
@@ -14784,6 +14800,7 @@ mgarchBEKK,vst
 MGBT,cran
 mgc,neurodata
 mgcca,bioc
+mgcpd,chaoqiw0324
 mgcv,cran
 mgcViz,mfasiolo
 MGDrivE,marshalllab
@@ -17826,6 +17843,7 @@ parade,cran
 paradox,mlr-org
 parafac4microbiome,grvanderploeg
 parallelDist,alexeckert
+ParallelDSM,chang4n
 ParallelLogger,ohdsi
 parallelly,futureverse
 parallelMap,mlr-org
@@ -18147,6 +18165,7 @@ pedigree,albartcoster
 pedigreemm,anainesvs
 pedigreeTools,rpedigree
 Pedixplorer,bioc
+pedkindraw,rmsharp
 pedMermaid,nilforooshan
 pedmut,magnusdv
 pedometrics,laboratorio-de-pedometria
@@ -19600,6 +19619,7 @@ pubmedR,massimoaria
 pubmedtk,bgcarlisle
 PubMedWordcloud,felixfan
 pubrplot,umarhussain-git
+pubsubr,formix
 pudu,pachadotdev
 puff,hammerling-research-group
 PUGMM,giorgiazaccaria
@@ -19689,6 +19709,7 @@ pye,ucmpyepackage
 pyinit,dakep
 pylintR,stla
 pyMTurkR,vineetbansal
+pyport,lauyeehow1986-hub
 pyramid,minatonakazawa
 pyrt,lauyeehow1986-hub
 pysd2r,jimduggan
@@ -19989,6 +20010,7 @@ quietR,thomascjohnson
 quiltr,cjbarrie
 quincunx,ascentsoftware
 quint,elisedus
+QuipuDocs,vyxugo
 quitefastmst,gagolews
 quollr,jayanilakshika
 quoradsR,pablosanmar
@@ -20397,6 +20419,7 @@ rbcc,kzst
 rbch,rucknium
 rbcmodel,keharr
 rBDAT,vochr
+rbe,tidymodels
 RBE3,cran
 Rbearcat,saannidhya
 Rbeast,zhaokg
@@ -20636,6 +20659,7 @@ rcppmlpackexamples,eddelbuettel
 RcppMsgPack,eddelbuettel
 RcppNLoptExample,eddelbuettel
 RcppNumerical,yixuan
+RcppOptimLib,sn248
 RcppParallel,rcppcore
 RcppPlanc,welch-lab
 RcppProgress,kforner
@@ -22248,6 +22272,7 @@ rquest,shenal-dkumara
 rquiz,saskiaotto
 rr,graemeblair
 rr2,arives
+rrabbit,lauyeehow1986-hub
 Rramas,cran
 rrandvec,jakobbossek
 rrapply,jorischau
@@ -22452,7 +22477,7 @@ RSVSim,bioc
 rSWeeP,bioc
 rswipl,mgondan
 RSYC,ptompalski
-Rsymphony,coin-or
+Rsymphony,kurthornik
 rsyncrosim,syncrosim
 rsyntax,kasperwelbers
 rsynthbio,synthesizebio
@@ -22589,6 +22614,7 @@ ruODK,ropensci
 rupturesRcpp,edelweiss611428
 rurality,cwimpy
 rurl,bart-turczynski
+rusagi,lauyeehow1986-hub
 rusckersso,cran
 rush,mlr-org
 rusk,thinkr-open
@@ -22901,6 +22927,7 @@ satres,josesamos
 SATS,wheelerb
 satuRn,bioc
 SaturnCoefficient,davidechicco
+saunadata,divelux
 SAutomata,cran
 SAVER,nzhanglab
 savingBiocObjects,bioc
@@ -26974,7 +27001,7 @@ tracktables,bioc
 TrackTrap,santosh4355
 trackViewer,bioc
 tractor.base,tractor
-trade,luciu5
+trade,oligopod
 tradeIndices,cran
 tradeoffaucdim,luisgarcez11
 tradepolicy,pachadotdev
@@ -27162,7 +27189,7 @@ TriMatch,jbryer
 trimcluster,valentint
 trimetStops,graysonwhite
 trimr,jimgrange
-trinROC,cran
+trinROC,reinhardfurrer
 trio,bioc
 TrioSGL,cran
 trip,trackage
@@ -28116,6 +28143,7 @@ Voyager,bioc
 vpc,ronkeizer
 VPdtw,ethanbass
 VplotR,bioc
+vpndetection,vpndetection-io
 vprint,barryzee
 vrnmf,kharchenkolab
 vroom,tidyverse
@@ -28556,6 +28584,7 @@ wrGraph,wraff
 WRI,alexpete
 wrictools,ninaziegenbein
 WrightMap,david-ti
+WRite,samuel-jobert
 writeAlizer,shmercer
 writeLog,jeffzifanwu
 writer,talegari

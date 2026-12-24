@@ -150,6 +150,11 @@
     "url": "https://github.com/tidymodels/probably"
   },
   {
+    "package": "rbe",
+    "maintainer": "Max Kuhn <max@posit.co>",
+    "url": "https://github.com/tidymodels/rbe"
+  },
+  {
     "package": "recipes",
     "maintainer": "Max Kuhn <max@posit.co>",
     "url": "https://github.com/tidymodels/recipes"

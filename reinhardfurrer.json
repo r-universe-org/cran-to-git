@@ -1,5 +1,10 @@
 [
   {
+    "package": "dotCall64",
+    "maintainer": "Reinhard Furrer <reinhard.furrer@uzh.ch>",
+    "url": "https://github.com/cran/dotCall64"
+  },
+  {
     "package": "spam",
     "maintainer": "Reinhard Furrer <reinhard.furrer@math.uzh.ch>",
     "url": "https://github.com/cran/spam"
@@ -8,5 +13,10 @@
     "package": "spam64",
     "maintainer": "Reinhard Furrer <reinhard.furrer@math.uzh.ch>",
     "url": "https://github.com/cran/spam64"
+  },
+  {
+    "package": "trinROC",
+    "maintainer": "Reinhard Furrer <reinhard.furrer@uzh.ch>",
+    "url": "https://github.com/cran/trinROC"
   }
 ]

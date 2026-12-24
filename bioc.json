@@ -5439,6 +5439,12 @@
     "registry": "bioc"
   },
   {
+    "package": "geneticumap",
+    "maintainer": "Hans A. Kestler <hans.kestler@uni-ulm.de>",
+    "url": "https://github.com/sysbio-bioinf/geneticumap",
+    "registry": "bioc"
+  },
+  {
     "package": "GeneTonic",
     "maintainer": "Federico Marini <marinif@uni-mainz.de>",
     "url": "https://github.com/federicomarini/genetonic",
@@ -6552,6 +6558,12 @@
     "package": "HubPub",
     "maintainer": "Kayla Interdonato <kayla.morrell16@gmail.com>",
     "url": "https://github.com/bioconductor/hubpub",
+    "registry": "bioc"
+  },
+  {
+    "package": "huGSVspliceR",
+    "maintainer": "Dzianis D. Sarnatski <denisiussarnatski@gmail.com>",
+    "url": "https://github.com/talvinstrannik/hugsvsplicer",
     "registry": "bioc"
   },
   {
@@ -8292,6 +8304,12 @@
     "package": "methylumi",
     "maintainer": "Sean Davis <seandavi@gmail.com>",
     "url": "https://github.com/seandavi/methylumi",
+    "registry": "bioc"
+  },
+  {
+    "package": "methylVCF",
+    "maintainer": "Francesc Català-Moll <fcatala@irsicaixa.es>",
+    "url": "https://github.com/xec-cm/methylvcf",
     "registry": "bioc"
   },
   {
