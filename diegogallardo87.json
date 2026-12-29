@@ -1,7 +1,52 @@
 [
   {
+    "package": "extrafrail",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/extrafrail"
+  },
+  {
+    "package": "flexFD",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/flexFD"
+  },
+  {
+    "package": "gentransmuted",
+    "maintainer": "Diego I. Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/gentransmuted"
+  },
+  {
+    "package": "ppweibull",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/ppweibull"
+  },
+  {
     "package": "PScr",
     "maintainer": "Diego Gallardo <diego.gallardo.mateluna@gmail.com>",
     "url": "https://github.com/cran/PScr"
+  },
+  {
+    "package": "RBE3",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/RBE3"
+  },
+  {
+    "package": "rregm",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/diegogallardo87/rregm"
+  },
+  {
+    "package": "skewMLRM",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/diegogallardo87/skewmlrm"
+  },
+  {
+    "package": "skewunit",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/cran/skewunit"
+  },
+  {
+    "package": "tpn",
+    "maintainer": "Diego Gallardo <dgallardo@ubiobio.cl>",
+    "url": "https://github.com/diegogallardo87/tpn"
   }
 ]
