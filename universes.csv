@@ -257,6 +257,7 @@ adklakedata,jeremylfarrell
 adlaplace,eborgnine
 adlift,cran
 ADLP,cran
+adm,sjevelazco
 admetshiny,xavierclementegarcia
 admiral,pharmaverse
 admiralagent,yanmingyu92
@@ -1627,6 +1628,7 @@ BayesRTMB,norimune
 bayesrules,bayes-rules
 bayess,jmm34
 BayesS5,minsuk000
+bayesSampleMix,dapr12
 BayesSampling,pedrosfig
 BayesSenMC,formidify
 BayesSIM,seowoo-jung
@@ -2270,6 +2272,7 @@ Blendstat,cran
 blima,bioc
 blindrecalc,imbi-heidelberg
 blindspiker,markhogue
+blindssd,gosukehommaex
 blink,cleanzr
 blisa,chenlaboratory
 bliss,pmgrollemund
@@ -5112,6 +5115,7 @@ cvcrand,hengshiyu
 CVD,cran
 cvdprevent,craig-parylo
 cvequality,benmarwick
+CVFcentroid,cran
 cvGEE,drizopoulos
 CVglasso,jmcurran
 cvLM,phipnye
@@ -5729,7 +5733,7 @@ depthR,penny4nonsense
 depthTools,aurora-torrente
 DEqMS,bioc
 DER,cran
-derank,leeyeondong
+derank,dinosni
 DeRezende.Ferreira,giosvialx
 derfinder,bioc
 derfinderHelper,bioc
@@ -6479,6 +6483,7 @@ DSAIDE,andreashandel
 DSAIRM,andreashandel
 DSAM,lark-max
 dsample,cran
+dsarima,novrisuhermi
 dsb,niaid
 dsBase,stuartwheater
 dsBaseClient,stuartwheater
@@ -7168,7 +7173,7 @@ emplikAUC,maizhou
 emplikCS,maizhou
 emplikDTA,toduckhanh
 emreliability,liuhuan90123
-ems,epimedplotly
+ems,cran
 EMSaov,ek-lee
 EMSC,khliland
 EMSNM,denglinsui
@@ -8106,6 +8111,7 @@ FCtools,cogbrainhealthlab
 fctutils,guokai8
 fcuk,thinkr-open
 FCUSUM,zedtaha
+fcv,cran
 FCVAR,leemorinucf
 fCWTr,lschneiderbauer
 FD,cran
@@ -9401,6 +9407,7 @@ GENLIB,cran
 genlogis,pinduzera
 GenMarkov,cran
 genMCMCDiag,lukeduttweiler
+genmeananalysis,cran
 GENMETA,kundupro
 geno2proteo,cran
 genoaligner,alrobles
@@ -11067,6 +11074,7 @@ hettx,bfifield
 hetu,ropengov
 heumilkr,lschneiderbauer
 heuristica,jeanimal
+hexamap,cisnet-cobras
 hexbin,edzer
 hexDensity,chenlaboratory
 hexfont,trevorld
@@ -11660,6 +11668,7 @@ IdeoViz,bioc
 ider,hinohide
 IDetect,anastasiou-andreas
 IDF,felixfauer
+idi,cran
 idiffomix,koyelucd
 iDIFr,thmsrgrs
 iDINGO,cran
@@ -11723,6 +11732,7 @@ ifs,siacus
 IFTPredictor,mudithabo
 ig.degree.betweenness,benyamindsmith
 ig.vancouver.2014.topcolour,rtanglao
+igamingtools,igamingtools
 IgAScores,microbialman
 iGasso,cran
 igblastr,bioc
@@ -12789,6 +12799,7 @@ kinesis,tesselle
 KinformR,sequencebio
 KingCountyHouses,cran
 KinMixLite,petergreen5678
+kinryuka,rezzy94
 kinship2,mayoverse
 KINSIMU,cran
 KinSwingR,bioc
@@ -13274,6 +13285,7 @@ letsRept,joao-svalencar
 lettervalue,gilberto-sassi
 leunbachR,pgmj
 levelSets,rrprf
+leveyjennings,npduylab
 levi,bioc
 levitate,lewinfox
 LEWIS,bitansa
@@ -14826,6 +14838,7 @@ MGMM,zrmacc
 MGnifyR,bioc
 MGPSDK,nathcarr55
 mgpStreamingSDK,nathcarr55
+MGRIDCOPULA,cran
 mgsa,bioc
 MGSDA,irinagain
 mGSFPCA,cran
@@ -16782,6 +16795,7 @@ noctua,dyfanjones
 nocturn,chronopsychiatry
 nodbi,ropensci
 node2vec,tianyang-0523
+nodecode,nodecode-ai
 nodeSub,thijsjanzen
 nodiv,mkborregaard
 nof1kit,haomeng797-ship-it
@@ -21278,6 +21292,7 @@ retriever,dosorio
 retrodesign,andytimm
 retrofit,bioc
 retroglyph,wlandau
+retrogroup,wlandau
 retroharmonize,dataobservatory-eu
 retrosheet,colindouglas
 retry,randy3k
@@ -23442,6 +23457,7 @@ semds,pmair78
 semEff,murphymv
 semEffect,phdmeiwp
 semeqmodels,sfcheung
+SEMFC,tenenhaus
 semfindr,sfcheung
 semFromKeys,timbainbridge
 semgram,omstuhler
@@ -24312,7 +24328,7 @@ SLModels,raznargimeno
 sloop,r-lib
 SLOPE,jolars
 slopes,ropensci
-SLOS,jodamatta
+SLOS,cran
 SlotLim,slotlim
 slouch,kopperud
 slowraker,crew102
@@ -24966,7 +24982,6 @@ SPINA,jwdietrich21
 spINAR,mfaymon
 spinBayes,jrenstat
 spind,levisc8
-spinebil,uschilaa
 spinifex,nspyrison
 spinner,pigian
 spinyReg,jchiquet
@@ -26034,6 +26049,7 @@ SyScSelection,cran
 sysfonts,yixuan
 sysid,syerramilli
 syslognet,philaris
+sysPrep,andrew-farrey
 Sysrecon,oyshilin
 sysreqr,choxos
 systemfit,r-forge
@@ -26310,7 +26326,6 @@ tensor,cran
 tensorA,cran
 tensorBF,suleimank
 tensorBSS,jmvirta
-TensorClustering,cran
 tensorEVD,marcoolopez
 tensorflow,rstudio
 TensorMCMC,cran
@@ -27171,7 +27186,6 @@ TrendTM,emilielebarbier74
 Trendtwosub,wangyuncw
 Trendy,bioc
 trendyy,josiahparry
-TRES,jingzzeng
 TRESS,bioc
 TRexSelector,jasinmachkour
 Tri.Hierarchical.IBDs,ashutoshdalal97
