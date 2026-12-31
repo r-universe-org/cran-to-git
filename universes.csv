@@ -1339,7 +1339,6 @@ bage,bayesiandemography
 bagged.outliertrees,rafajpsantos
 baggingbwsel,rubenfcasal
 baggingReserve,cran
-baggr,wwiecek
 BAGofT,cran
 BAGS,bioc
 baguette,tidymodels
@@ -4738,6 +4737,7 @@ coxphw,biometrician
 CoxPlus,jnpeng
 CoxRMSTSimpson,fordeia
 coxrobust,shanascogin
+CoxRTL,gaohuer
 coxsei,fchenunswms
 coxstream,tommycarstensen
 CP,andreasstatsr
@@ -4794,6 +4794,7 @@ cpt,johanngb
 CPTACdata,bioc
 cptcity,ibarraespinosa
 CptNonPar,euanmcgonigle
+cpv2017,denis-yen
 cpvSNP,bioc
 cqn,bioc
 cqrReg,cran
@@ -7173,7 +7174,7 @@ emplikAUC,maizhou
 emplikCS,maizhou
 emplikDTA,toduckhanh
 emreliability,liuhuan90123
-ems,cran
+ems,epimedplotly
 EMSaov,ek-lee
 EMSC,khliland
 EMSNM,denglinsui
@@ -9560,7 +9561,6 @@ geospatialsuite,cwru-sdle
 geosphere,rspatial
 geospt,amsantac
 geosptdb,carlosm77
-geostan,connordonegan
 geostats,pvermees
 geostatsp,eborgnine
 GEOsubmission,bioc
@@ -11304,6 +11304,7 @@ houba,cran
 hours2lessons,vladbazon
 housingData,hafen
 hover,r4fun
+hovercraft,insightsurge
 howler,ashbaldry
 howManyImputations,josherrickson
 howzatR,lukelockley
@@ -12954,6 +12955,7 @@ kvkapiR,coeneisma
 kvr2,indenkun
 KWCChangepoint,adeeb99
 KWELA,rfeissiv
+kyma,pigian
 kyotil,youyifong
 kza,closebrian
 kzs,cran
@@ -24328,7 +24330,7 @@ SLModels,raznargimeno
 sloop,r-lib
 SLOPE,jolars
 slopes,ropensci
-SLOS,cran
+SLOS,jodamatta
 SlotLim,slotlim
 slouch,kopperud
 slowraker,crew102
@@ -27308,6 +27310,7 @@ tseffects,sorenjordan
 TSEind,joshlmiller1978
 tseLCA,samleebyu
 TSENAT,bioc
+tsengine,djpedregal
 tsensembler,vcerqueira
 tsentiment,hakkisabah
 TSEntropies,jiritomcala
