@@ -1,5 +1,11 @@
 [
   {
+    "package": "lpaport",
+    "maintainer": "Hasan Djidu <hasandjidu@gmail.com>",
+    "url": "https://github.com/hdmeasure/lpaport",
+    "subdir": "lpaport"
+  },
+  {
     "package": "measureR",
     "maintainer": "Hasan Djidu <hasandjidu@gmail.com>",
     "url": "https://github.com/hdmeasure/measurer"
