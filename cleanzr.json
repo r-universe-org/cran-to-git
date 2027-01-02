@@ -1,11 +1,5 @@
 [
   {
-    "package": "blink",
-    "maintainer": "Rebecca Steorts <beka@stat.duke.edu>",
-    "url": "https://github.com/cleanzr/blink",
-    "registry": "archived"
-  },
-  {
     "package": "cd",
     "maintainer": "Rebecca Steorts <beka@stat.duke.edu>",
     "url": "https://github.com/cleanzr/cd"
@@ -19,12 +13,6 @@
     "package": "cora",
     "maintainer": "Rebecca Steorts <beka@stat.duke.edu>",
     "url": "https://github.com/cleanzr/cora"
-  },
-  {
-    "package": "klsh",
-    "maintainer": "Rebecca Steorts <beka@stat.duke.edu>",
-    "url": "https://github.com/cleanzr/klsh",
-    "registry": "archived"
   },
   {
     "package": "representr",
